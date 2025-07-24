@@ -1,0 +1,1001 @@
+adulteration_id,product_name,brand,category,adulterant,detection_date,detection_method,severity,health_risk,action_taken
+1,Butter,BrandB,Dairy,Artificial sweeteners,5/11/2024,Microbiological Analysis,1,1,2
+2,Chicken,BrandC,Meat,Coloring agents,5/23/2024,Sensory Evaluation,2,2,3
+3,Yogurt,BrandC,Dairy,Artificial sweeteners,2/17/2024,Sensory Evaluation,2,0,1
+4,Wine,BrandB,Beverages,Coloring agents,5/16/2024,Spectroscopy,0,2,2
+5,Bread,BrandD,Bakery,Water,6/6/2024,Chemical Analysis,2,2,3
+6,Wine,BrandD,Beverages,Melamine,5/12/2024,Microbiological Analysis,2,2,1
+7,Beef,BrandC,Meat,Melamine,4/1/2024,Chemical Analysis,0,2,1
+8,Juice,BrandD,Beverages,Melamine,3/18/2024,Chemical Analysis,1,0,0
+9,Chicken,BrandC,Meat,Artificial sweeteners,6/14/2024,Microbiological Analysis,0,1,1
+10,Milk,BrandA,Dairy,Melamine,4/23/2024,Spectroscopy,1,2,0
+11,Cheese,BrandA,Dairy,Coloring agents,2/25/2024,Sensory Evaluation,1,1,1
+12,Milk,BrandA,Dairy,Melamine,3/7/2024,Sensory Evaluation,1,1,3
+13,Bread,BrandC,Bakery,Chalk,4/1/2024,Chemical Analysis,0,0,2
+14,Beef,BrandA,Meat,Chalk,6/13/2024,Chemical Analysis,1,2,3
+15,Juice,BrandA,Beverages,Melamine,4/13/2024,Sensory Evaluation,2,1,1
+16,Honey,BrandB,Bakery,Melamine,5/13/2024,Spectroscopy,0,2,1
+17,Wine,BrandE,Beverages,Melamine,4/7/2024,Chemical Analysis,2,1,2
+18,Yogurt,BrandB,Dairy,Chalk,6/10/2024,Spectroscopy,1,0,1
+19,Honey,BrandE,Bakery,Melamine,3/3/2024,Spectroscopy,0,2,0
+20,Honey,BrandC,Bakery,Coloring agents,4/19/2024,Microbiological Analysis,1,1,1
+21,Wine,BrandE,Beverages,Coloring agents,4/19/2024,Spectroscopy,1,2,0
+22,Cheese,BrandA,Dairy,Melamine,3/18/2024,Microbiological Analysis,1,0,0
+23,Wine,BrandD,Beverages,Coloring agents,2/5/2024,Spectroscopy,2,1,2
+24,Milk,BrandE,Dairy,Melamine,3/17/2024,Sensory Evaluation,0,2,3
+25,Juice,BrandC,Beverages,Coloring agents,2/26/2024,Chemical Analysis,1,0,1
+26,Honey,BrandE,Bakery,Chalk,6/14/2024,Chemical Analysis,2,0,3
+27,Chicken,BrandE,Meat,Coloring agents,3/20/2024,Spectroscopy,0,1,3
+28,Cheese,BrandC,Dairy,Chalk,3/25/2024,Sensory Evaluation,1,2,1
+29,Beef,BrandC,Meat,Melamine,5/19/2024,Spectroscopy,1,0,2
+30,Beef,BrandE,Meat,Melamine,5/30/2024,Spectroscopy,1,2,2
+31,Chicken,BrandA,Meat,Water,1/2/2024,Microbiological Analysis,0,2,0
+32,Honey,BrandB,Bakery,Melamine,6/16/2024,Spectroscopy,1,0,0
+33,Yogurt,BrandE,Dairy,Chalk,6/2/2024,Microbiological Analysis,1,2,1
+34,Honey,BrandD,Bakery,Water,6/5/2024,Spectroscopy,2,0,0
+35,Juice,BrandE,Beverages,Water,6/9/2024,Spectroscopy,1,1,2
+36,Honey,BrandE,Bakery,Melamine,1/31/2024,Microbiological Analysis,2,2,3
+37,Yogurt,BrandA,Dairy,Water,2/19/2024,Microbiological Analysis,1,0,1
+38,Honey,BrandA,Bakery,Artificial sweeteners,5/3/2024,Spectroscopy,2,1,3
+39,Cheese,BrandD,Dairy,Coloring agents,1/20/2024,Spectroscopy,0,0,2
+40,Yogurt,BrandC,Dairy,Melamine,5/15/2024,Microbiological Analysis,0,2,0
+41,Juice,BrandD,Beverages,Chalk,6/9/2024,Chemical Analysis,0,0,2
+42,Milk,BrandD,Dairy,Artificial sweeteners,4/9/2024,Microbiological Analysis,2,1,1
+43,Bread,BrandC,Bakery,Melamine,3/29/2024,Sensory Evaluation,0,0,0
+44,Milk,BrandA,Dairy,Melamine,5/2/2024,Spectroscopy,2,0,2
+45,Cheese,BrandC,Dairy,Melamine,2/25/2024,Chemical Analysis,2,2,0
+46,Beef,BrandC,Meat,Melamine,1/13/2024,Sensory Evaluation,0,1,1
+47,Milk,BrandA,Dairy,Water,6/17/2024,Sensory Evaluation,1,0,3
+48,Milk,BrandB,Dairy,Chalk,3/12/2024,Microbiological Analysis,0,1,1
+49,Juice,BrandB,Beverages,Coloring agents,3/1/2024,Chemical Analysis,1,2,2
+50,Butter,BrandE,Dairy,Chalk,6/23/2024,Chemical Analysis,0,1,2
+51,Yogurt,BrandA,Dairy,Artificial sweeteners,6/8/2024,Microbiological Analysis,0,2,3
+52,Yogurt,BrandC,Dairy,Melamine,2/12/2024,Spectroscopy,2,2,3
+53,Cheese,BrandB,Dairy,Coloring agents,6/2/2024,Spectroscopy,1,0,1
+54,Chicken,BrandE,Meat,Melamine,3/17/2024,Spectroscopy,2,1,0
+55,Yogurt,BrandA,Dairy,Coloring agents,5/24/2024,Microbiological Analysis,0,1,2
+56,Milk,BrandD,Dairy,Artificial sweeteners,1/16/2024,Sensory Evaluation,0,1,2
+57,Wine,BrandA,Beverages,Water,5/21/2024,Sensory Evaluation,1,2,3
+58,Butter,BrandA,Dairy,Melamine,6/2/2024,Chemical Analysis,1,2,3
+59,Wine,BrandA,Beverages,Chalk,2/6/2024,Spectroscopy,1,1,3
+60,Bread,BrandD,Bakery,Chalk,3/26/2024,Sensory Evaluation,1,2,1
+61,Yogurt,BrandA,Dairy,Coloring agents,5/24/2024,Sensory Evaluation,0,2,1
+62,Butter,BrandB,Dairy,Chalk,6/7/2024,Microbiological Analysis,0,0,0
+63,Milk,BrandC,Dairy,Melamine,5/27/2024,Microbiological Analysis,0,2,1
+64,Butter,BrandD,Dairy,Water,5/7/2024,Spectroscopy,0,1,1
+65,Honey,BrandE,Bakery,Chalk,1/12/2024,Microbiological Analysis,0,2,3
+66,Chicken,BrandD,Meat,Artificial sweeteners,1/8/2024,Spectroscopy,0,2,3
+67,Wine,BrandE,Beverages,Coloring agents,1/27/2024,Spectroscopy,0,1,0
+68,Cheese,BrandC,Dairy,Coloring agents,1/31/2024,Sensory Evaluation,1,1,1
+69,Juice,BrandD,Beverages,Chalk,5/1/2024,Chemical Analysis,0,1,2
+70,Chicken,BrandE,Meat,Artificial sweeteners,3/20/2024,Microbiological Analysis,1,2,1
+71,Chicken,BrandB,Meat,Coloring agents,1/17/2024,Microbiological Analysis,2,1,0
+72,Yogurt,BrandD,Dairy,Artificial sweeteners,5/23/2024,Microbiological Analysis,1,0,3
+73,Wine,BrandD,Beverages,Water,6/1/2024,Spectroscopy,0,1,0
+74,Juice,BrandE,Beverages,Artificial sweeteners,5/21/2024,Sensory Evaluation,2,0,2
+75,Bread,BrandC,Bakery,Water,5/6/2024,Sensory Evaluation,2,1,1
+76,Honey,BrandA,Bakery,Melamine,4/11/2024,Sensory Evaluation,0,0,3
+77,Bread,BrandE,Bakery,Chalk,5/28/2024,Spectroscopy,2,0,0
+78,Cheese,BrandC,Dairy,Water,3/3/2024,Sensory Evaluation,0,2,2
+79,Cheese,BrandC,Dairy,Chalk,4/24/2024,Sensory Evaluation,2,0,2
+80,Juice,BrandB,Beverages,Coloring agents,5/30/2024,Microbiological Analysis,1,0,2
+81,Bread,BrandC,Bakery,Chalk,1/10/2024,Spectroscopy,0,0,0
+82,Yogurt,BrandE,Dairy,Water,1/14/2024,Spectroscopy,0,2,3
+83,Milk,BrandC,Dairy,Artificial sweeteners,4/26/2024,Chemical Analysis,1,0,2
+84,Chicken,BrandC,Meat,Chalk,3/7/2024,Sensory Evaluation,1,2,2
+85,Bread,BrandD,Bakery,Artificial sweeteners,4/30/2024,Chemical Analysis,1,2,1
+86,Chicken,BrandB,Meat,Coloring agents,6/5/2024,Spectroscopy,0,0,1
+87,Bread,BrandC,Bakery,Melamine,5/27/2024,Microbiological Analysis,0,0,0
+88,Honey,BrandC,Bakery,Artificial sweeteners,3/30/2024,Spectroscopy,2,2,1
+89,Cheese,BrandD,Dairy,Melamine,2/26/2024,Sensory Evaluation,0,2,0
+90,Juice,BrandE,Beverages,Chalk,2/25/2024,Microbiological Analysis,2,0,1
+91,Chicken,BrandB,Meat,Chalk,2/10/2024,Spectroscopy,0,2,3
+92,Bread,BrandA,Bakery,Artificial sweeteners,2/6/2024,Spectroscopy,0,2,2
+93,Yogurt,BrandC,Dairy,Artificial sweeteners,2/7/2024,Chemical Analysis,0,1,1
+94,Juice,BrandC,Beverages,Water,3/18/2024,Microbiological Analysis,0,0,1
+95,Butter,BrandD,Dairy,Melamine,6/3/2024,Chemical Analysis,2,2,2
+96,Butter,BrandE,Dairy,Coloring agents,1/12/2024,Microbiological Analysis,1,1,1
+97,Wine,BrandE,Beverages,Artificial sweeteners,3/2/2024,Chemical Analysis,0,0,3
+98,Beef,BrandB,Meat,Chalk,5/1/2024,Chemical Analysis,1,2,0
+99,Juice,BrandD,Beverages,Artificial sweeteners,5/8/2024,Sensory Evaluation,0,0,2
+100,Milk,BrandB,Dairy,Artificial sweeteners,1/29/2024,Chemical Analysis,2,2,3
+101,Milk,BrandD,Dairy,Water,1/30/2024,Sensory Evaluation,2,0,1
+102,Juice,BrandC,Beverages,Chalk,5/1/2024,Chemical Analysis,2,2,1
+103,Butter,BrandB,Dairy,Water,6/1/2024,Spectroscopy,1,0,3
+104,Bread,BrandA,Bakery,Artificial sweeteners,1/12/2024,Microbiological Analysis,2,2,1
+105,Milk,BrandA,Dairy,Water,5/13/2024,Sensory Evaluation,2,2,3
+106,Milk,BrandD,Dairy,Artificial sweeteners,1/10/2024,Microbiological Analysis,0,2,3
+107,Wine,BrandB,Beverages,Melamine,5/9/2024,Spectroscopy,2,1,1
+108,Cheese,BrandD,Dairy,Melamine,5/29/2024,Microbiological Analysis,0,1,1
+109,Wine,BrandC,Beverages,Artificial sweeteners,6/7/2024,Spectroscopy,0,2,1
+110,Butter,BrandC,Dairy,Water,3/13/2024,Microbiological Analysis,2,0,2
+111,Chicken,BrandD,Meat,Coloring agents,1/16/2024,Sensory Evaluation,1,1,2
+112,Yogurt,BrandC,Dairy,Coloring agents,1/27/2024,Chemical Analysis,2,2,3
+113,Beef,BrandC,Meat,Melamine,1/5/2024,Microbiological Analysis,2,0,1
+114,Cheese,BrandE,Dairy,Chalk,4/16/2024,Sensory Evaluation,1,0,3
+115,Butter,BrandC,Dairy,Water,5/26/2024,Chemical Analysis,2,1,3
+116,Cheese,BrandC,Dairy,Coloring agents,1/15/2024,Microbiological Analysis,2,1,0
+117,Wine,BrandA,Beverages,Water,2/15/2024,Microbiological Analysis,0,1,3
+118,Chicken,BrandB,Meat,Water,5/2/2024,Microbiological Analysis,0,2,0
+119,Butter,BrandE,Dairy,Melamine,4/23/2024,Microbiological Analysis,0,1,2
+120,Juice,BrandC,Beverages,Water,5/7/2024,Spectroscopy,0,1,1
+121,Chicken,BrandB,Meat,Melamine,3/5/2024,Chemical Analysis,1,2,2
+122,Wine,BrandD,Beverages,Coloring agents,5/19/2024,Microbiological Analysis,2,0,1
+123,Butter,BrandE,Dairy,Chalk,2/25/2024,Microbiological Analysis,1,0,1
+124,Juice,BrandC,Beverages,Artificial sweeteners,5/7/2024,Spectroscopy,0,0,3
+125,Wine,BrandC,Beverages,Melamine,5/11/2024,Spectroscopy,2,1,0
+126,Beef,BrandC,Meat,Water,6/6/2024,Spectroscopy,2,0,3
+127,Juice,BrandC,Beverages,Coloring agents,2/12/2024,Microbiological Analysis,1,1,2
+128,Yogurt,BrandD,Dairy,Melamine,1/10/2024,Spectroscopy,1,0,3
+129,Juice,BrandB,Beverages,Chalk,3/8/2024,Spectroscopy,2,0,3
+130,Bread,BrandB,Bakery,Melamine,2/25/2024,Microbiological Analysis,1,0,2
+131,Beef,BrandC,Meat,Melamine,4/27/2024,Microbiological Analysis,2,1,3
+132,Beef,BrandD,Meat,Coloring agents,6/3/2024,Spectroscopy,2,1,2
+133,Juice,BrandC,Beverages,Coloring agents,5/14/2024,Microbiological Analysis,1,2,2
+134,Bread,BrandE,Bakery,Melamine,1/3/2024,Chemical Analysis,1,1,3
+135,Beef,BrandD,Meat,Melamine,5/2/2024,Spectroscopy,2,2,2
+136,Beef,BrandD,Meat,Water,1/17/2024,Spectroscopy,0,0,1
+137,Butter,BrandA,Dairy,Water,1/14/2024,Sensory Evaluation,0,2,2
+138,Milk,BrandA,Dairy,Melamine,6/15/2024,Chemical Analysis,0,2,1
+139,Cheese,BrandD,Dairy,Coloring agents,1/6/2024,Sensory Evaluation,0,2,2
+140,Honey,BrandB,Bakery,Coloring agents,1/24/2024,Chemical Analysis,0,1,2
+141,Cheese,BrandE,Dairy,Chalk,3/8/2024,Spectroscopy,0,0,2
+142,Honey,BrandA,Bakery,Melamine,2/22/2024,Chemical Analysis,1,0,3
+143,Butter,BrandA,Dairy,Coloring agents,6/6/2024,Sensory Evaluation,0,0,0
+144,Chicken,BrandB,Meat,Melamine,6/11/2024,Spectroscopy,1,1,1
+145,Juice,BrandB,Beverages,Coloring agents,3/26/2024,Chemical Analysis,1,2,3
+146,Bread,BrandD,Bakery,Artificial sweeteners,5/15/2024,Spectroscopy,2,1,0
+147,Yogurt,BrandC,Dairy,Water,5/11/2024,Chemical Analysis,1,1,2
+148,Juice,BrandD,Beverages,Artificial sweeteners,4/29/2024,Microbiological Analysis,0,0,2
+149,Chicken,BrandE,Meat,Artificial sweeteners,2/10/2024,Sensory Evaluation,0,0,0
+150,Milk,BrandC,Dairy,Coloring agents,4/12/2024,Chemical Analysis,0,1,2
+151,Cheese,BrandB,Dairy,Melamine,1/31/2024,Chemical Analysis,1,2,1
+152,Honey,BrandB,Bakery,Chalk,4/29/2024,Microbiological Analysis,2,0,1
+153,Bread,BrandD,Bakery,Chalk,1/28/2024,Spectroscopy,2,0,0
+154,Beef,BrandD,Meat,Water,3/30/2024,Microbiological Analysis,1,0,0
+155,Chicken,BrandA,Meat,Artificial sweeteners,6/16/2024,Spectroscopy,1,0,0
+156,Chicken,BrandB,Meat,Chalk,5/28/2024,Chemical Analysis,0,2,2
+157,Chicken,BrandD,Meat,Artificial sweeteners,6/26/2024,Chemical Analysis,1,1,3
+158,Bread,BrandC,Bakery,Artificial sweeteners,5/9/2024,Microbiological Analysis,2,1,1
+159,Butter,BrandC,Dairy,Chalk,3/15/2024,Microbiological Analysis,1,1,2
+160,Honey,BrandD,Bakery,Melamine,5/9/2024,Spectroscopy,1,1,1
+161,Milk,BrandD,Dairy,Melamine,3/22/2024,Sensory Evaluation,1,0,2
+162,Wine,BrandD,Beverages,Coloring agents,6/29/2024,Chemical Analysis,2,1,2
+163,Bread,BrandE,Bakery,Melamine,3/10/2024,Microbiological Analysis,0,0,0
+164,Honey,BrandD,Bakery,Chalk,1/27/2024,Sensory Evaluation,2,1,3
+165,Juice,BrandD,Beverages,Coloring agents,5/20/2024,Spectroscopy,0,0,0
+166,Juice,BrandC,Beverages,Artificial sweeteners,1/14/2024,Chemical Analysis,1,1,3
+167,Butter,BrandD,Dairy,Water,2/16/2024,Spectroscopy,2,2,1
+168,Bread,BrandA,Bakery,Coloring agents,4/24/2024,Spectroscopy,1,2,1
+169,Wine,BrandE,Beverages,Melamine,3/26/2024,Microbiological Analysis,0,2,3
+170,Yogurt,BrandA,Dairy,Water,6/14/2024,Sensory Evaluation,2,1,2
+171,Milk,BrandB,Dairy,Chalk,4/16/2024,Sensory Evaluation,0,2,1
+172,Beef,BrandC,Meat,Coloring agents,2/5/2024,Chemical Analysis,1,0,1
+173,Bread,BrandD,Bakery,Water,2/1/2024,Spectroscopy,2,1,3
+174,Chicken,BrandD,Meat,Melamine,6/21/2024,Spectroscopy,0,0,3
+175,Bread,BrandE,Bakery,Melamine,1/29/2024,Sensory Evaluation,2,0,3
+176,Chicken,BrandA,Meat,Coloring agents,1/20/2024,Chemical Analysis,2,1,3
+177,Bread,BrandA,Bakery,Chalk,3/28/2024,Sensory Evaluation,1,1,1
+178,Cheese,BrandD,Dairy,Chalk,3/26/2024,Chemical Analysis,0,1,0
+179,Yogurt,BrandE,Dairy,Water,3/26/2024,Sensory Evaluation,1,1,2
+180,Juice,BrandA,Beverages,Artificial sweeteners,2/16/2024,Sensory Evaluation,1,1,1
+181,Wine,BrandB,Beverages,Artificial sweeteners,2/12/2024,Chemical Analysis,2,2,0
+182,Juice,BrandE,Beverages,Water,5/28/2024,Microbiological Analysis,0,1,0
+183,Honey,BrandE,Bakery,Water,3/4/2024,Microbiological Analysis,2,2,2
+184,Beef,BrandA,Meat,Chalk,6/13/2024,Spectroscopy,1,1,2
+185,Beef,BrandC,Meat,Chalk,3/20/2024,Chemical Analysis,0,0,0
+186,Milk,BrandA,Dairy,Chalk,2/10/2024,Microbiological Analysis,0,0,1
+187,Chicken,BrandB,Meat,Chalk,5/15/2024,Spectroscopy,0,2,2
+188,Cheese,BrandA,Dairy,Melamine,6/13/2024,Chemical Analysis,1,1,1
+189,Butter,BrandA,Dairy,Water,5/5/2024,Spectroscopy,1,1,3
+190,Juice,BrandD,Beverages,Chalk,2/27/2024,Spectroscopy,2,1,3
+191,Bread,BrandE,Bakery,Artificial sweeteners,1/18/2024,Spectroscopy,1,2,1
+192,Milk,BrandC,Dairy,Water,6/10/2024,Spectroscopy,1,2,3
+193,Juice,BrandA,Beverages,Artificial sweeteners,4/8/2024,Microbiological Analysis,1,2,0
+194,Bread,BrandC,Bakery,Water,5/13/2024,Sensory Evaluation,2,2,1
+195,Juice,BrandC,Beverages,Coloring agents,3/25/2024,Sensory Evaluation,0,2,0
+196,Honey,BrandE,Bakery,Chalk,4/9/2024,Chemical Analysis,0,2,3
+197,Cheese,BrandC,Dairy,Coloring agents,4/29/2024,Sensory Evaluation,1,2,2
+198,Wine,BrandC,Beverages,Water,6/13/2024,Chemical Analysis,2,0,3
+199,Juice,BrandD,Beverages,Chalk,2/2/2024,Sensory Evaluation,0,0,2
+200,Juice,BrandB,Beverages,Artificial sweeteners,6/19/2024,Spectroscopy,0,0,1
+201,Chicken,BrandB,Meat,Water,4/10/2024,Chemical Analysis,0,2,0
+202,Beef,BrandA,Meat,Coloring agents,4/1/2024,Chemical Analysis,0,0,2
+203,Juice,BrandC,Beverages,Water,6/15/2024,Chemical Analysis,0,2,3
+204,Chicken,BrandB,Meat,Coloring agents,4/4/2024,Chemical Analysis,0,2,0
+205,Chicken,BrandB,Meat,Water,6/5/2024,Microbiological Analysis,1,1,0
+206,Beef,BrandA,Meat,Coloring agents,4/21/2024,Spectroscopy,0,1,0
+207,Butter,BrandC,Dairy,Artificial sweeteners,6/9/2024,Chemical Analysis,1,2,0
+208,Honey,BrandA,Bakery,Chalk,6/25/2024,Chemical Analysis,1,1,0
+209,Juice,BrandA,Beverages,Melamine,2/21/2024,Chemical Analysis,0,0,0
+210,Juice,BrandC,Beverages,Artificial sweeteners,3/24/2024,Spectroscopy,2,2,0
+211,Honey,BrandB,Bakery,Chalk,6/8/2024,Sensory Evaluation,0,0,1
+212,Yogurt,BrandA,Dairy,Chalk,5/13/2024,Sensory Evaluation,2,0,2
+213,Juice,BrandB,Beverages,Coloring agents,4/4/2024,Chemical Analysis,0,0,1
+214,Juice,BrandC,Beverages,Chalk,6/28/2024,Chemical Analysis,1,0,1
+215,Milk,BrandE,Dairy,Chalk,6/2/2024,Sensory Evaluation,1,0,0
+216,Chicken,BrandD,Meat,Melamine,6/5/2024,Chemical Analysis,2,0,1
+217,Yogurt,BrandA,Dairy,Chalk,2/21/2024,Sensory Evaluation,2,1,0
+218,Yogurt,BrandE,Dairy,Artificial sweeteners,3/15/2024,Chemical Analysis,2,2,2
+219,Chicken,BrandB,Meat,Coloring agents,4/15/2024,Spectroscopy,2,0,0
+220,Juice,BrandD,Beverages,Artificial sweeteners,5/3/2024,Spectroscopy,0,1,2
+221,Honey,BrandD,Bakery,Water,2/26/2024,Chemical Analysis,2,2,1
+222,Chicken,BrandC,Meat,Artificial sweeteners,4/8/2024,Chemical Analysis,0,1,0
+223,Butter,BrandC,Dairy,Coloring agents,5/30/2024,Microbiological Analysis,1,2,2
+224,Milk,BrandD,Dairy,Water,6/18/2024,Sensory Evaluation,0,1,0
+225,Beef,BrandC,Meat,Coloring agents,2/4/2024,Spectroscopy,1,0,0
+226,Milk,BrandB,Dairy,Water,5/30/2024,Sensory Evaluation,0,0,2
+227,Butter,BrandB,Dairy,Water,5/22/2024,Spectroscopy,1,2,0
+228,Bread,BrandD,Bakery,Coloring agents,5/8/2024,Microbiological Analysis,0,0,1
+229,Beef,BrandE,Meat,Coloring agents,4/27/2024,Chemical Analysis,1,2,3
+230,Juice,BrandA,Beverages,Chalk,1/6/2024,Microbiological Analysis,0,2,1
+231,Juice,BrandD,Beverages,Water,4/13/2024,Microbiological Analysis,1,0,0
+232,Juice,BrandB,Beverages,Coloring agents,5/14/2024,Spectroscopy,0,1,1
+233,Juice,BrandE,Beverages,Melamine,1/18/2024,Chemical Analysis,0,1,2
+234,Yogurt,BrandE,Dairy,Artificial sweeteners,2/10/2024,Sensory Evaluation,2,1,0
+235,Wine,BrandD,Beverages,Coloring agents,3/7/2024,Chemical Analysis,0,1,1
+236,Wine,BrandA,Beverages,Artificial sweeteners,1/15/2024,Sensory Evaluation,2,0,0
+237,Cheese,BrandA,Dairy,Coloring agents,5/4/2024,Chemical Analysis,2,1,1
+238,Cheese,BrandE,Dairy,Melamine,5/10/2024,Microbiological Analysis,2,0,0
+239,Chicken,BrandC,Meat,Coloring agents,6/10/2024,Spectroscopy,0,2,0
+240,Milk,BrandD,Dairy,Melamine,2/17/2024,Sensory Evaluation,1,2,0
+241,Butter,BrandE,Dairy,Artificial sweeteners,3/23/2024,Microbiological Analysis,2,0,0
+242,Juice,BrandC,Beverages,Coloring agents,6/6/2024,Microbiological Analysis,0,0,3
+243,Chicken,BrandD,Meat,Coloring agents,6/15/2024,Microbiological Analysis,2,0,1
+244,Honey,BrandD,Bakery,Artificial sweeteners,5/4/2024,Microbiological Analysis,2,1,3
+245,Juice,BrandC,Beverages,Artificial sweeteners,2/29/2024,Microbiological Analysis,1,1,1
+246,Cheese,BrandA,Dairy,Melamine,5/26/2024,Chemical Analysis,0,1,2
+247,Juice,BrandB,Beverages,Coloring agents,6/6/2024,Chemical Analysis,1,1,3
+248,Yogurt,BrandC,Dairy,Melamine,5/3/2024,Spectroscopy,0,0,3
+249,Cheese,BrandB,Dairy,Coloring agents,1/24/2024,Microbiological Analysis,0,1,0
+250,Yogurt,BrandA,Dairy,Water,4/26/2024,Spectroscopy,2,0,0
+251,Juice,BrandE,Beverages,Coloring agents,1/13/2024,Sensory Evaluation,2,2,0
+252,Cheese,BrandB,Dairy,Coloring agents,4/30/2024,Chemical Analysis,0,1,0
+253,Milk,BrandD,Dairy,Melamine,6/14/2024,Chemical Analysis,1,0,1
+254,Milk,BrandE,Dairy,Chalk,1/20/2024,Microbiological Analysis,1,0,0
+255,Bread,BrandE,Bakery,Melamine,5/23/2024,Spectroscopy,1,2,1
+256,Honey,BrandD,Bakery,Artificial sweeteners,1/10/2024,Chemical Analysis,2,0,2
+257,Cheese,BrandA,Dairy,Coloring agents,2/25/2024,Microbiological Analysis,1,0,3
+258,Chicken,BrandD,Meat,Artificial sweeteners,4/20/2024,Microbiological Analysis,2,0,1
+259,Chicken,BrandB,Meat,Artificial sweeteners,2/15/2024,Sensory Evaluation,1,2,3
+260,Cheese,BrandB,Dairy,Artificial sweeteners,2/7/2024,Chemical Analysis,1,2,3
+261,Milk,BrandB,Dairy,Artificial sweeteners,4/23/2024,Sensory Evaluation,1,0,0
+262,Milk,BrandB,Dairy,Water,2/13/2024,Microbiological Analysis,2,1,2
+263,Bread,BrandB,Bakery,Coloring agents,4/26/2024,Sensory Evaluation,1,1,0
+264,Bread,BrandB,Bakery,Coloring agents,3/17/2024,Microbiological Analysis,1,0,2
+265,Honey,BrandC,Bakery,Coloring agents,6/28/2024,Sensory Evaluation,2,0,1
+266,Honey,BrandA,Bakery,Melamine,4/28/2024,Spectroscopy,1,0,2
+267,Chicken,BrandE,Meat,Melamine,5/23/2024,Chemical Analysis,0,0,3
+268,Honey,BrandE,Bakery,Artificial sweeteners,4/29/2024,Microbiological Analysis,2,2,1
+269,Juice,BrandC,Beverages,Artificial sweeteners,1/21/2024,Microbiological Analysis,2,0,3
+270,Bread,BrandE,Bakery,Water,1/16/2024,Sensory Evaluation,1,1,1
+271,Chicken,BrandE,Meat,Chalk,5/20/2024,Spectroscopy,2,1,0
+272,Chicken,BrandD,Meat,Coloring agents,6/25/2024,Spectroscopy,2,2,3
+273,Wine,BrandB,Beverages,Water,1/1/2024,Microbiological Analysis,2,2,2
+274,Yogurt,BrandE,Dairy,Chalk,6/17/2024,Sensory Evaluation,1,1,3
+275,Juice,BrandC,Beverages,Coloring agents,6/14/2024,Sensory Evaluation,0,1,2
+276,Cheese,BrandD,Dairy,Melamine,5/8/2024,Chemical Analysis,1,0,0
+277,Honey,BrandD,Bakery,Chalk,4/19/2024,Spectroscopy,0,0,2
+278,Honey,BrandE,Bakery,Coloring agents,2/22/2024,Microbiological Analysis,0,0,0
+279,Chicken,BrandB,Meat,Water,3/2/2024,Spectroscopy,0,1,1
+280,Butter,BrandB,Dairy,Coloring agents,1/22/2024,Chemical Analysis,2,0,0
+281,Beef,BrandE,Meat,Artificial sweeteners,4/19/2024,Spectroscopy,0,0,2
+282,Cheese,BrandE,Dairy,Water,4/2/2024,Sensory Evaluation,2,0,2
+283,Yogurt,BrandE,Dairy,Water,1/15/2024,Microbiological Analysis,1,1,2
+284,Butter,BrandC,Dairy,Chalk,5/30/2024,Chemical Analysis,0,2,3
+285,Cheese,BrandD,Dairy,Melamine,5/5/2024,Chemical Analysis,2,1,1
+286,Chicken,BrandE,Meat,Artificial sweeteners,3/10/2024,Microbiological Analysis,0,1,3
+287,Milk,BrandD,Dairy,Artificial sweeteners,1/17/2024,Spectroscopy,2,0,1
+288,Honey,BrandD,Bakery,Chalk,5/8/2024,Microbiological Analysis,1,2,1
+289,Milk,BrandC,Dairy,Water,5/31/2024,Microbiological Analysis,1,1,1
+290,Bread,BrandE,Bakery,Coloring agents,1/12/2024,Microbiological Analysis,1,2,2
+291,Yogurt,BrandE,Dairy,Coloring agents,3/1/2024,Spectroscopy,1,1,0
+292,Beef,BrandD,Meat,Coloring agents,2/12/2024,Sensory Evaluation,2,0,1
+293,Honey,BrandE,Bakery,Water,3/29/2024,Chemical Analysis,2,0,0
+294,Yogurt,BrandD,Dairy,Chalk,6/14/2024,Spectroscopy,2,2,3
+295,Beef,BrandC,Meat,Artificial sweeteners,2/10/2024,Microbiological Analysis,0,0,2
+296,Cheese,BrandD,Dairy,Coloring agents,1/23/2024,Microbiological Analysis,1,1,3
+297,Yogurt,BrandA,Dairy,Melamine,4/20/2024,Spectroscopy,0,0,2
+298,Beef,BrandE,Meat,Melamine,2/17/2024,Chemical Analysis,2,0,1
+299,Yogurt,BrandE,Dairy,Melamine,5/22/2024,Microbiological Analysis,0,2,2
+300,Chicken,BrandD,Meat,Coloring agents,6/19/2024,Spectroscopy,1,0,3
+301,Milk,BrandB,Dairy,Artificial sweeteners,1/25/2024,Sensory Evaluation,2,1,2
+302,Honey,BrandB,Bakery,Artificial sweeteners,4/6/2024,Microbiological Analysis,0,2,1
+303,Milk,BrandB,Dairy,Melamine,4/12/2024,Spectroscopy,2,2,1
+304,Juice,BrandC,Beverages,Artificial sweeteners,2/13/2024,Microbiological Analysis,1,2,0
+305,Bread,BrandE,Bakery,Chalk,6/15/2024,Chemical Analysis,0,1,0
+306,Cheese,BrandD,Dairy,Chalk,2/1/2024,Spectroscopy,1,0,0
+307,Chicken,BrandB,Meat,Water,2/7/2024,Spectroscopy,0,2,3
+308,Chicken,BrandA,Meat,Chalk,5/12/2024,Chemical Analysis,2,2,2
+309,Butter,BrandA,Dairy,Chalk,2/10/2024,Sensory Evaluation,0,0,1
+310,Wine,BrandC,Beverages,Coloring agents,6/20/2024,Chemical Analysis,1,2,3
+311,Milk,BrandB,Dairy,Melamine,2/11/2024,Chemical Analysis,2,0,3
+312,Bread,BrandD,Bakery,Chalk,4/20/2024,Sensory Evaluation,1,2,1
+313,Honey,BrandA,Bakery,Chalk,2/26/2024,Sensory Evaluation,2,2,3
+314,Yogurt,BrandD,Dairy,Melamine,3/30/2024,Spectroscopy,0,2,3
+315,Butter,BrandC,Dairy,Chalk,5/14/2024,Chemical Analysis,0,2,0
+316,Beef,BrandC,Meat,Chalk,5/16/2024,Sensory Evaluation,2,0,3
+317,Bread,BrandA,Bakery,Artificial sweeteners,1/20/2024,Microbiological Analysis,2,2,1
+318,Milk,BrandC,Dairy,Chalk,5/18/2024,Spectroscopy,1,0,3
+319,Honey,BrandA,Bakery,Water,3/3/2024,Microbiological Analysis,1,1,3
+320,Milk,BrandA,Dairy,Chalk,5/25/2024,Sensory Evaluation,0,0,1
+321,Juice,BrandC,Beverages,Artificial sweeteners,3/31/2024,Spectroscopy,0,1,3
+322,Honey,BrandD,Bakery,Water,4/10/2024,Sensory Evaluation,0,1,2
+323,Juice,BrandB,Beverages,Melamine,6/29/2024,Spectroscopy,0,0,3
+324,Yogurt,BrandC,Dairy,Artificial sweeteners,4/27/2024,Sensory Evaluation,2,1,0
+325,Milk,BrandA,Dairy,Chalk,1/22/2024,Microbiological Analysis,0,1,3
+326,Beef,BrandE,Meat,Water,5/13/2024,Spectroscopy,1,1,0
+327,Cheese,BrandC,Dairy,Water,3/31/2024,Microbiological Analysis,0,0,2
+328,Yogurt,BrandE,Dairy,Chalk,1/2/2024,Spectroscopy,1,1,3
+329,Juice,BrandA,Beverages,Melamine,5/13/2024,Spectroscopy,1,1,1
+330,Wine,BrandE,Beverages,Water,4/19/2024,Sensory Evaluation,2,0,1
+331,Beef,BrandB,Meat,Melamine,1/2/2024,Chemical Analysis,2,1,1
+332,Butter,BrandB,Dairy,Melamine,6/18/2024,Microbiological Analysis,2,0,1
+333,Bread,BrandA,Bakery,Melamine,5/26/2024,Chemical Analysis,2,1,0
+334,Beef,BrandD,Meat,Coloring agents,2/26/2024,Sensory Evaluation,2,1,0
+335,Honey,BrandB,Bakery,Chalk,3/19/2024,Spectroscopy,2,0,1
+336,Chicken,BrandC,Meat,Coloring agents,6/20/2024,Sensory Evaluation,0,2,3
+337,Butter,BrandC,Dairy,Coloring agents,4/10/2024,Chemical Analysis,2,0,2
+338,Honey,BrandD,Bakery,Coloring agents,5/11/2024,Spectroscopy,2,0,3
+339,Chicken,BrandC,Meat,Chalk,2/23/2024,Sensory Evaluation,2,0,0
+340,Milk,BrandC,Dairy,Melamine,1/17/2024,Sensory Evaluation,0,2,1
+341,Honey,BrandD,Bakery,Artificial sweeteners,3/31/2024,Microbiological Analysis,2,1,0
+342,Beef,BrandA,Meat,Melamine,2/29/2024,Spectroscopy,0,2,3
+343,Cheese,BrandC,Dairy,Water,4/28/2024,Chemical Analysis,0,2,1
+344,Honey,BrandC,Bakery,Coloring agents,6/7/2024,Chemical Analysis,2,2,3
+345,Chicken,BrandC,Meat,Chalk,3/17/2024,Spectroscopy,0,0,0
+346,Juice,BrandE,Beverages,Artificial sweeteners,2/26/2024,Microbiological Analysis,0,2,3
+347,Juice,BrandD,Beverages,Chalk,2/19/2024,Spectroscopy,1,1,3
+348,Juice,BrandB,Beverages,Artificial sweeteners,6/1/2024,Chemical Analysis,2,2,2
+349,Milk,BrandD,Dairy,Coloring agents,3/5/2024,Microbiological Analysis,1,2,2
+350,Beef,BrandD,Meat,Melamine,4/11/2024,Microbiological Analysis,2,2,1
+351,Bread,BrandD,Bakery,Coloring agents,4/22/2024,Sensory Evaluation,2,0,2
+352,Bread,BrandE,Bakery,Water,6/19/2024,Spectroscopy,1,1,1
+353,Butter,BrandC,Dairy,Chalk,2/21/2024,Sensory Evaluation,1,1,1
+354,Yogurt,BrandB,Dairy,Water,1/28/2024,Sensory Evaluation,1,0,1
+355,Chicken,BrandE,Meat,Water,5/7/2024,Sensory Evaluation,0,0,3
+356,Juice,BrandE,Beverages,Chalk,5/12/2024,Chemical Analysis,2,0,0
+357,Milk,BrandA,Dairy,Coloring agents,5/28/2024,Chemical Analysis,1,2,1
+358,Yogurt,BrandB,Dairy,Chalk,1/18/2024,Spectroscopy,0,2,0
+359,Butter,BrandD,Dairy,Coloring agents,1/27/2024,Microbiological Analysis,0,1,1
+360,Honey,BrandE,Bakery,Chalk,6/3/2024,Chemical Analysis,2,0,3
+361,Yogurt,BrandA,Dairy,Coloring agents,5/11/2024,Microbiological Analysis,2,1,2
+362,Beef,BrandA,Meat,Melamine,6/30/2024,Microbiological Analysis,2,1,0
+363,Milk,BrandA,Dairy,Water,5/7/2024,Chemical Analysis,2,2,3
+364,Juice,BrandA,Beverages,Coloring agents,1/19/2024,Sensory Evaluation,0,2,1
+365,Chicken,BrandA,Meat,Coloring agents,5/8/2024,Microbiological Analysis,1,1,0
+366,Honey,BrandB,Bakery,Artificial sweeteners,6/14/2024,Sensory Evaluation,0,0,3
+367,Bread,BrandC,Bakery,Artificial sweeteners,2/3/2024,Sensory Evaluation,2,2,1
+368,Beef,BrandD,Meat,Chalk,4/12/2024,Spectroscopy,0,1,1
+369,Milk,BrandC,Dairy,Melamine,2/25/2024,Spectroscopy,2,0,1
+370,Milk,BrandE,Dairy,Coloring agents,2/18/2024,Chemical Analysis,1,0,3
+371,Wine,BrandD,Beverages,Water,2/6/2024,Spectroscopy,2,2,2
+372,Bread,BrandC,Bakery,Melamine,6/21/2024,Spectroscopy,0,2,2
+373,Chicken,BrandA,Meat,Coloring agents,3/15/2024,Microbiological Analysis,2,1,0
+374,Milk,BrandB,Dairy,Coloring agents,3/18/2024,Sensory Evaluation,2,1,0
+375,Milk,BrandD,Dairy,Water,2/16/2024,Chemical Analysis,2,1,0
+376,Cheese,BrandC,Dairy,Coloring agents,2/19/2024,Sensory Evaluation,0,0,3
+377,Honey,BrandA,Bakery,Melamine,1/11/2024,Chemical Analysis,0,1,2
+378,Chicken,BrandA,Meat,Chalk,3/1/2024,Sensory Evaluation,2,1,3
+379,Cheese,BrandB,Dairy,Artificial sweeteners,5/29/2024,Chemical Analysis,2,2,2
+380,Juice,BrandE,Beverages,Coloring agents,5/19/2024,Spectroscopy,2,0,2
+381,Yogurt,BrandC,Dairy,Water,5/21/2024,Sensory Evaluation,2,1,2
+382,Chicken,BrandA,Meat,Coloring agents,1/8/2024,Chemical Analysis,0,1,1
+383,Wine,BrandB,Beverages,Water,6/21/2024,Sensory Evaluation,2,1,1
+384,Wine,BrandC,Beverages,Melamine,2/20/2024,Chemical Analysis,0,1,0
+385,Beef,BrandC,Meat,Coloring agents,4/13/2024,Sensory Evaluation,1,1,0
+386,Yogurt,BrandE,Dairy,Coloring agents,1/31/2024,Sensory Evaluation,2,1,3
+387,Milk,BrandE,Dairy,Coloring agents,1/20/2024,Sensory Evaluation,0,2,3
+388,Wine,BrandC,Beverages,Coloring agents,6/7/2024,Spectroscopy,0,1,1
+389,Beef,BrandE,Meat,Chalk,6/18/2024,Chemical Analysis,0,2,1
+390,Bread,BrandA,Bakery,Water,5/20/2024,Spectroscopy,2,1,3
+391,Honey,BrandB,Bakery,Melamine,6/19/2024,Sensory Evaluation,2,1,0
+392,Bread,BrandA,Bakery,Water,1/28/2024,Chemical Analysis,0,1,3
+393,Juice,BrandD,Beverages,Water,5/23/2024,Chemical Analysis,0,2,1
+394,Juice,BrandE,Beverages,Artificial sweeteners,5/25/2024,Spectroscopy,1,1,1
+395,Juice,BrandE,Beverages,Coloring agents,4/23/2024,Spectroscopy,0,2,3
+396,Butter,BrandB,Dairy,Melamine,6/6/2024,Chemical Analysis,0,0,3
+397,Bread,BrandE,Bakery,Artificial sweeteners,2/17/2024,Chemical Analysis,1,2,3
+398,Yogurt,BrandB,Dairy,Coloring agents,6/28/2024,Sensory Evaluation,0,1,0
+399,Bread,BrandC,Bakery,Water,3/21/2024,Chemical Analysis,1,2,1
+400,Wine,BrandE,Beverages,Melamine,3/18/2024,Spectroscopy,0,1,2
+401,Chicken,BrandA,Meat,Chalk,5/2/2024,Chemical Analysis,0,2,1
+402,Honey,BrandB,Bakery,Coloring agents,3/11/2024,Microbiological Analysis,1,2,2
+403,Juice,BrandD,Beverages,Water,5/16/2024,Sensory Evaluation,2,1,1
+404,Honey,BrandC,Bakery,Chalk,1/30/2024,Chemical Analysis,0,1,1
+405,Chicken,BrandB,Meat,Artificial sweeteners,2/2/2024,Microbiological Analysis,0,0,0
+406,Butter,BrandB,Dairy,Chalk,5/6/2024,Microbiological Analysis,0,2,3
+407,Wine,BrandC,Beverages,Artificial sweeteners,3/9/2024,Sensory Evaluation,0,2,0
+408,Beef,BrandA,Meat,Artificial sweeteners,3/31/2024,Sensory Evaluation,0,2,0
+409,Honey,BrandD,Bakery,Chalk,5/19/2024,Spectroscopy,2,1,0
+410,Butter,BrandA,Dairy,Chalk,1/10/2024,Chemical Analysis,2,0,2
+411,Yogurt,BrandA,Dairy,Chalk,2/24/2024,Spectroscopy,1,0,2
+412,Honey,BrandA,Bakery,Chalk,4/6/2024,Chemical Analysis,0,1,3
+413,Wine,BrandE,Beverages,Chalk,3/9/2024,Microbiological Analysis,0,2,3
+414,Beef,BrandD,Meat,Chalk,5/23/2024,Spectroscopy,0,1,1
+415,Butter,BrandB,Dairy,Chalk,2/18/2024,Chemical Analysis,0,1,3
+416,Milk,BrandB,Dairy,Chalk,2/10/2024,Microbiological Analysis,0,0,2
+417,Yogurt,BrandA,Dairy,Chalk,2/14/2024,Sensory Evaluation,1,1,1
+418,Juice,BrandC,Beverages,Coloring agents,2/18/2024,Spectroscopy,0,1,3
+419,Cheese,BrandD,Dairy,Chalk,5/30/2024,Chemical Analysis,1,1,2
+420,Juice,BrandA,Beverages,Melamine,3/7/2024,Chemical Analysis,0,0,3
+421,Juice,BrandA,Beverages,Melamine,2/15/2024,Microbiological Analysis,0,1,1
+422,Beef,BrandB,Meat,Artificial sweeteners,3/2/2024,Chemical Analysis,1,1,1
+423,Cheese,BrandB,Dairy,Water,4/14/2024,Spectroscopy,2,2,3
+424,Bread,BrandC,Bakery,Water,5/11/2024,Spectroscopy,1,1,1
+425,Cheese,BrandE,Dairy,Melamine,5/9/2024,Microbiological Analysis,2,0,1
+426,Chicken,BrandE,Meat,Artificial sweeteners,4/10/2024,Spectroscopy,0,1,0
+427,Butter,BrandC,Dairy,Melamine,4/4/2024,Chemical Analysis,1,1,2
+428,Beef,BrandA,Meat,Artificial sweeteners,4/30/2024,Spectroscopy,0,1,2
+429,Chicken,BrandD,Meat,Coloring agents,3/31/2024,Sensory Evaluation,2,0,0
+430,Juice,BrandD,Beverages,Chalk,3/16/2024,Chemical Analysis,2,1,2
+431,Chicken,BrandD,Meat,Water,4/6/2024,Spectroscopy,2,2,1
+432,Yogurt,BrandB,Dairy,Water,3/24/2024,Microbiological Analysis,2,1,1
+433,Butter,BrandD,Dairy,Chalk,5/19/2024,Sensory Evaluation,1,1,0
+434,Cheese,BrandD,Dairy,Artificial sweeteners,2/29/2024,Sensory Evaluation,1,0,2
+435,Yogurt,BrandE,Dairy,Coloring agents,4/11/2024,Sensory Evaluation,1,0,0
+436,Chicken,BrandD,Meat,Melamine,5/17/2024,Chemical Analysis,0,1,0
+437,Wine,BrandC,Beverages,Artificial sweeteners,5/4/2024,Spectroscopy,1,2,1
+438,Yogurt,BrandE,Dairy,Coloring agents,4/16/2024,Chemical Analysis,0,1,1
+439,Milk,BrandB,Dairy,Chalk,5/30/2024,Chemical Analysis,1,1,2
+440,Bread,BrandE,Bakery,Melamine,5/6/2024,Spectroscopy,0,2,0
+441,Milk,BrandA,Dairy,Water,6/12/2024,Chemical Analysis,1,1,3
+442,Wine,BrandB,Beverages,Coloring agents,3/7/2024,Sensory Evaluation,2,1,2
+443,Butter,BrandA,Dairy,Chalk,4/17/2024,Sensory Evaluation,2,1,0
+444,Yogurt,BrandA,Dairy,Chalk,3/7/2024,Chemical Analysis,2,0,0
+445,Wine,BrandB,Beverages,Artificial sweeteners,4/15/2024,Chemical Analysis,1,1,3
+446,Wine,BrandA,Beverages,Water,2/3/2024,Microbiological Analysis,0,2,1
+447,Yogurt,BrandA,Dairy,Artificial sweeteners,5/31/2024,Chemical Analysis,0,0,2
+448,Milk,BrandA,Dairy,Coloring agents,4/24/2024,Chemical Analysis,1,2,0
+449,Chicken,BrandD,Meat,Melamine,2/22/2024,Microbiological Analysis,1,1,1
+450,Yogurt,BrandE,Dairy,Artificial sweeteners,4/2/2024,Microbiological Analysis,1,1,0
+451,Honey,BrandD,Bakery,Chalk,5/12/2024,Sensory Evaluation,0,2,1
+452,Beef,BrandD,Meat,Artificial sweeteners,5/23/2024,Microbiological Analysis,1,1,1
+453,Wine,BrandE,Beverages,Chalk,1/20/2024,Chemical Analysis,0,1,1
+454,Yogurt,BrandE,Dairy,Water,4/14/2024,Spectroscopy,0,1,0
+455,Cheese,BrandC,Dairy,Melamine,2/26/2024,Spectroscopy,1,1,0
+456,Milk,BrandE,Dairy,Coloring agents,2/16/2024,Sensory Evaluation,1,1,3
+457,Milk,BrandD,Dairy,Chalk,1/25/2024,Sensory Evaluation,0,1,0
+458,Honey,BrandB,Bakery,Artificial sweeteners,1/17/2024,Sensory Evaluation,0,1,3
+459,Butter,BrandE,Dairy,Coloring agents,4/17/2024,Sensory Evaluation,2,1,1
+460,Cheese,BrandB,Dairy,Chalk,4/23/2024,Microbiological Analysis,0,2,0
+461,Cheese,BrandE,Dairy,Coloring agents,4/25/2024,Spectroscopy,1,2,0
+462,Wine,BrandD,Beverages,Coloring agents,3/29/2024,Chemical Analysis,2,0,3
+463,Cheese,BrandE,Dairy,Water,4/15/2024,Chemical Analysis,0,0,1
+464,Butter,BrandE,Dairy,Artificial sweeteners,6/30/2024,Sensory Evaluation,2,0,3
+465,Juice,BrandE,Beverages,Coloring agents,4/14/2024,Spectroscopy,0,0,3
+466,Juice,BrandA,Beverages,Artificial sweeteners,4/16/2024,Sensory Evaluation,1,1,0
+467,Juice,BrandE,Beverages,Chalk,3/29/2024,Microbiological Analysis,2,2,2
+468,Wine,BrandE,Beverages,Melamine,6/9/2024,Chemical Analysis,2,2,1
+469,Butter,BrandC,Dairy,Chalk,3/25/2024,Sensory Evaluation,1,1,3
+470,Juice,BrandC,Beverages,Chalk,1/31/2024,Sensory Evaluation,0,0,3
+471,Beef,BrandA,Meat,Chalk,3/7/2024,Chemical Analysis,2,1,2
+472,Yogurt,BrandC,Dairy,Coloring agents,2/24/2024,Microbiological Analysis,0,0,0
+473,Milk,BrandE,Dairy,Melamine,2/16/2024,Sensory Evaluation,2,1,3
+474,Bread,BrandE,Bakery,Coloring agents,4/19/2024,Chemical Analysis,2,1,0
+475,Bread,BrandE,Bakery,Artificial sweeteners,4/19/2024,Chemical Analysis,1,0,1
+476,Milk,BrandA,Dairy,Artificial sweeteners,6/8/2024,Microbiological Analysis,1,0,1
+477,Juice,BrandB,Beverages,Melamine,4/16/2024,Spectroscopy,0,2,0
+478,Yogurt,BrandB,Dairy,Chalk,5/27/2024,Chemical Analysis,0,0,1
+479,Yogurt,BrandD,Dairy,Coloring agents,2/23/2024,Chemical Analysis,1,2,2
+480,Juice,BrandC,Beverages,Water,6/12/2024,Sensory Evaluation,1,2,1
+481,Chicken,BrandB,Meat,Melamine,6/12/2024,Chemical Analysis,1,1,3
+482,Cheese,BrandC,Dairy,Coloring agents,4/11/2024,Chemical Analysis,0,1,3
+483,Milk,BrandD,Dairy,Chalk,6/3/2024,Sensory Evaluation,0,2,0
+484,Cheese,BrandD,Dairy,Chalk,4/13/2024,Sensory Evaluation,1,2,2
+485,Cheese,BrandD,Dairy,Water,1/11/2024,Spectroscopy,1,1,2
+486,Milk,BrandB,Dairy,Artificial sweeteners,3/31/2024,Spectroscopy,1,2,3
+487,Butter,BrandE,Dairy,Melamine,3/30/2024,Spectroscopy,2,0,1
+488,Honey,BrandE,Bakery,Artificial sweeteners,2/18/2024,Spectroscopy,0,0,0
+489,Yogurt,BrandC,Dairy,Artificial sweeteners,1/22/2024,Chemical Analysis,2,2,0
+490,Bread,BrandA,Bakery,Artificial sweeteners,1/1/2024,Sensory Evaluation,1,1,3
+491,Yogurt,BrandD,Dairy,Water,3/30/2024,Spectroscopy,2,0,1
+492,Butter,BrandD,Dairy,Water,6/18/2024,Chemical Analysis,2,2,3
+493,Butter,BrandA,Dairy,Water,5/15/2024,Microbiological Analysis,0,0,3
+494,Beef,BrandB,Meat,Artificial sweeteners,2/3/2024,Microbiological Analysis,0,2,1
+495,Juice,BrandC,Beverages,Water,2/1/2024,Microbiological Analysis,0,1,0
+496,Milk,BrandB,Dairy,Chalk,3/25/2024,Microbiological Analysis,2,1,1
+497,Beef,BrandC,Meat,Artificial sweeteners,1/10/2024,Microbiological Analysis,2,0,3
+498,Juice,BrandB,Beverages,Artificial sweeteners,1/18/2024,Chemical Analysis,2,0,1
+499,Juice,BrandE,Beverages,Water,2/14/2024,Spectroscopy,2,1,2
+500,Cheese,BrandC,Dairy,Water,5/4/2024,Sensory Evaluation,1,0,3
+501,Yogurt,BrandC,Dairy,Coloring agents,1/26/2024,Spectroscopy,1,0,3
+502,Beef,BrandA,Meat,Melamine,6/30/2024,Spectroscopy,2,0,1
+503,Juice,BrandB,Beverages,Coloring agents,5/28/2024,Sensory Evaluation,2,0,2
+504,Chicken,BrandE,Meat,Melamine,4/28/2024,Chemical Analysis,2,1,2
+505,Chicken,BrandE,Meat,Water,3/27/2024,Chemical Analysis,1,1,0
+506,Butter,BrandD,Dairy,Chalk,2/27/2024,Spectroscopy,1,2,2
+507,Bread,BrandE,Bakery,Melamine,1/24/2024,Spectroscopy,0,2,3
+508,Wine,BrandD,Beverages,Coloring agents,5/10/2024,Spectroscopy,1,1,3
+509,Butter,BrandC,Dairy,Coloring agents,1/7/2024,Sensory Evaluation,0,0,1
+510,Beef,BrandA,Meat,Coloring agents,2/15/2024,Spectroscopy,0,1,0
+511,Wine,BrandD,Beverages,Artificial sweeteners,5/5/2024,Microbiological Analysis,1,0,1
+512,Juice,BrandD,Beverages,Melamine,2/22/2024,Spectroscopy,0,0,0
+513,Bread,BrandE,Bakery,Melamine,4/25/2024,Sensory Evaluation,0,2,2
+514,Honey,BrandA,Bakery,Water,3/21/2024,Chemical Analysis,0,1,3
+515,Wine,BrandA,Beverages,Water,2/5/2024,Chemical Analysis,0,2,0
+516,Wine,BrandA,Beverages,Coloring agents,5/10/2024,Spectroscopy,1,1,1
+517,Juice,BrandC,Beverages,Coloring agents,5/1/2024,Sensory Evaluation,2,1,0
+518,Yogurt,BrandC,Dairy,Coloring agents,1/15/2024,Spectroscopy,1,0,0
+519,Bread,BrandE,Bakery,Melamine,5/24/2024,Spectroscopy,0,0,1
+520,Chicken,BrandD,Meat,Melamine,6/23/2024,Microbiological Analysis,1,0,1
+521,Milk,BrandC,Dairy,Coloring agents,5/11/2024,Spectroscopy,2,1,0
+522,Yogurt,BrandB,Dairy,Chalk,5/26/2024,Sensory Evaluation,0,0,1
+523,Bread,BrandB,Bakery,Coloring agents,2/19/2024,Sensory Evaluation,0,2,2
+524,Honey,BrandC,Bakery,Melamine,1/29/2024,Microbiological Analysis,0,2,0
+525,Wine,BrandD,Beverages,Water,6/20/2024,Chemical Analysis,0,2,0
+526,Yogurt,BrandA,Dairy,Coloring agents,3/1/2024,Spectroscopy,2,0,1
+527,Beef,BrandE,Meat,Chalk,6/4/2024,Spectroscopy,1,1,0
+528,Wine,BrandA,Beverages,Melamine,3/16/2024,Microbiological Analysis,0,1,3
+529,Bread,BrandC,Bakery,Chalk,1/4/2024,Sensory Evaluation,1,1,3
+530,Honey,BrandB,Bakery,Artificial sweeteners,4/26/2024,Chemical Analysis,0,2,2
+531,Wine,BrandC,Beverages,Coloring agents,6/27/2024,Spectroscopy,1,0,2
+532,Wine,BrandD,Beverages,Artificial sweeteners,6/5/2024,Spectroscopy,2,1,2
+533,Chicken,BrandA,Meat,Water,1/11/2024,Sensory Evaluation,2,2,1
+534,Chicken,BrandE,Meat,Chalk,3/28/2024,Spectroscopy,2,1,1
+535,Chicken,BrandA,Meat,Chalk,1/17/2024,Spectroscopy,1,1,0
+536,Beef,BrandE,Meat,Water,1/15/2024,Spectroscopy,1,0,2
+537,Juice,BrandA,Beverages,Water,2/7/2024,Sensory Evaluation,0,2,3
+538,Chicken,BrandD,Meat,Melamine,1/9/2024,Microbiological Analysis,0,1,2
+539,Juice,BrandA,Beverages,Artificial sweeteners,3/5/2024,Microbiological Analysis,1,2,0
+540,Wine,BrandA,Beverages,Water,3/11/2024,Sensory Evaluation,0,0,1
+541,Beef,BrandA,Meat,Water,5/19/2024,Sensory Evaluation,0,1,2
+542,Bread,BrandB,Bakery,Artificial sweeteners,1/14/2024,Chemical Analysis,2,1,0
+543,Juice,BrandE,Beverages,Artificial sweeteners,1/9/2024,Microbiological Analysis,2,2,1
+544,Yogurt,BrandB,Dairy,Artificial sweeteners,4/16/2024,Microbiological Analysis,0,2,3
+545,Yogurt,BrandC,Dairy,Artificial sweeteners,3/20/2024,Microbiological Analysis,1,2,2
+546,Milk,BrandD,Dairy,Chalk,2/15/2024,Microbiological Analysis,0,2,1
+547,Butter,BrandC,Dairy,Melamine,2/5/2024,Chemical Analysis,1,2,0
+548,Chicken,BrandD,Meat,Melamine,4/7/2024,Sensory Evaluation,0,2,3
+549,Cheese,BrandA,Dairy,Chalk,4/22/2024,Spectroscopy,2,1,0
+550,Juice,BrandD,Beverages,Melamine,6/22/2024,Microbiological Analysis,1,0,2
+551,Wine,BrandB,Beverages,Artificial sweeteners,1/19/2024,Sensory Evaluation,0,0,0
+552,Juice,BrandE,Beverages,Coloring agents,1/27/2024,Sensory Evaluation,2,1,2
+553,Beef,BrandB,Meat,Melamine,3/31/2024,Microbiological Analysis,2,1,2
+554,Chicken,BrandC,Meat,Artificial sweeteners,1/23/2024,Spectroscopy,0,0,1
+555,Juice,BrandE,Beverages,Melamine,1/29/2024,Microbiological Analysis,0,0,2
+556,Cheese,BrandE,Dairy,Melamine,1/15/2024,Chemical Analysis,1,1,0
+557,Milk,BrandA,Dairy,Chalk,3/5/2024,Sensory Evaluation,1,2,1
+558,Bread,BrandC,Bakery,Water,6/19/2024,Sensory Evaluation,0,2,2
+559,Milk,BrandA,Dairy,Coloring agents,1/23/2024,Microbiological Analysis,2,0,1
+560,Milk,BrandA,Dairy,Melamine,4/11/2024,Spectroscopy,2,2,0
+561,Wine,BrandC,Beverages,Water,4/28/2024,Microbiological Analysis,1,1,2
+562,Wine,BrandB,Beverages,Water,5/3/2024,Microbiological Analysis,0,2,0
+563,Yogurt,BrandB,Dairy,Melamine,2/5/2024,Spectroscopy,0,0,0
+564,Beef,BrandD,Meat,Melamine,4/10/2024,Spectroscopy,2,1,0
+565,Bread,BrandC,Bakery,Melamine,1/18/2024,Sensory Evaluation,1,2,0
+566,Bread,BrandD,Bakery,Artificial sweeteners,3/30/2024,Chemical Analysis,2,1,3
+567,Cheese,BrandB,Dairy,Water,3/10/2024,Microbiological Analysis,2,1,1
+568,Juice,BrandC,Beverages,Artificial sweeteners,2/9/2024,Spectroscopy,2,0,2
+569,Milk,BrandD,Dairy,Artificial sweeteners,6/24/2024,Sensory Evaluation,0,1,3
+570,Beef,BrandA,Meat,Melamine,6/9/2024,Microbiological Analysis,2,2,0
+571,Milk,BrandC,Dairy,Coloring agents,6/23/2024,Microbiological Analysis,2,0,2
+572,Butter,BrandE,Dairy,Melamine,1/10/2024,Microbiological Analysis,0,1,2
+573,Chicken,BrandD,Meat,Water,3/11/2024,Chemical Analysis,0,1,2
+574,Cheese,BrandC,Dairy,Artificial sweeteners,5/7/2024,Sensory Evaluation,1,2,2
+575,Beef,BrandC,Meat,Coloring agents,1/17/2024,Sensory Evaluation,1,0,1
+576,Yogurt,BrandD,Dairy,Melamine,1/23/2024,Sensory Evaluation,2,2,3
+577,Beef,BrandE,Meat,Artificial sweeteners,6/6/2024,Chemical Analysis,1,1,3
+578,Milk,BrandD,Dairy,Water,2/15/2024,Sensory Evaluation,1,2,0
+579,Bread,BrandB,Bakery,Melamine,3/6/2024,Sensory Evaluation,0,1,0
+580,Bread,BrandC,Bakery,Artificial sweeteners,4/5/2024,Microbiological Analysis,2,0,2
+581,Bread,BrandB,Bakery,Water,6/28/2024,Sensory Evaluation,0,1,0
+582,Beef,BrandC,Meat,Coloring agents,6/7/2024,Spectroscopy,2,2,3
+583,Milk,BrandD,Dairy,Chalk,2/3/2024,Spectroscopy,1,2,2
+584,Honey,BrandB,Bakery,Chalk,1/20/2024,Spectroscopy,0,1,3
+585,Wine,BrandA,Beverages,Artificial sweeteners,5/27/2024,Chemical Analysis,1,2,3
+586,Yogurt,BrandC,Dairy,Chalk,3/7/2024,Chemical Analysis,1,2,1
+587,Wine,BrandE,Beverages,Melamine,4/19/2024,Spectroscopy,0,2,1
+588,Chicken,BrandB,Meat,Chalk,3/25/2024,Spectroscopy,2,1,3
+589,Bread,BrandC,Bakery,Melamine,2/11/2024,Spectroscopy,1,1,0
+590,Butter,BrandC,Dairy,Melamine,3/14/2024,Sensory Evaluation,2,2,1
+591,Wine,BrandD,Beverages,Water,2/4/2024,Sensory Evaluation,0,0,1
+592,Juice,BrandD,Beverages,Melamine,2/18/2024,Sensory Evaluation,0,1,1
+593,Beef,BrandD,Meat,Water,4/30/2024,Spectroscopy,1,0,2
+594,Honey,BrandD,Bakery,Coloring agents,6/10/2024,Spectroscopy,1,1,0
+595,Juice,BrandC,Beverages,Water,1/16/2024,Spectroscopy,2,1,1
+596,Milk,BrandC,Dairy,Chalk,2/9/2024,Sensory Evaluation,2,1,3
+597,Wine,BrandC,Beverages,Chalk,1/27/2024,Spectroscopy,2,0,1
+598,Milk,BrandB,Dairy,Water,5/26/2024,Sensory Evaluation,2,2,0
+599,Wine,BrandA,Beverages,Melamine,3/1/2024,Spectroscopy,0,0,2
+600,Bread,BrandA,Bakery,Water,3/2/2024,Chemical Analysis,1,2,2
+601,Yogurt,BrandD,Dairy,Artificial sweeteners,4/30/2024,Microbiological Analysis,1,2,1
+602,Wine,BrandC,Beverages,Chalk,6/2/2024,Chemical Analysis,2,0,3
+603,Beef,BrandE,Meat,Water,2/1/2024,Microbiological Analysis,1,2,1
+604,Wine,BrandC,Beverages,Artificial sweeteners,4/29/2024,Sensory Evaluation,0,0,1
+605,Milk,BrandD,Dairy,Chalk,4/18/2024,Microbiological Analysis,1,0,2
+606,Honey,BrandC,Bakery,Melamine,3/17/2024,Sensory Evaluation,0,1,0
+607,Wine,BrandC,Beverages,Melamine,1/20/2024,Sensory Evaluation,0,0,2
+608,Yogurt,BrandC,Dairy,Melamine,5/13/2024,Microbiological Analysis,0,1,0
+609,Cheese,BrandC,Dairy,Melamine,2/26/2024,Sensory Evaluation,1,0,1
+610,Yogurt,BrandA,Dairy,Coloring agents,6/10/2024,Spectroscopy,1,0,3
+611,Juice,BrandD,Beverages,Coloring agents,3/7/2024,Sensory Evaluation,2,1,2
+612,Bread,BrandE,Bakery,Artificial sweeteners,6/8/2024,Microbiological Analysis,1,2,0
+613,Butter,BrandD,Dairy,Melamine,4/15/2024,Chemical Analysis,1,2,1
+614,Cheese,BrandC,Dairy,Water,6/21/2024,Microbiological Analysis,1,0,2
+615,Chicken,BrandE,Meat,Coloring agents,6/5/2024,Sensory Evaluation,2,0,1
+616,Milk,BrandD,Dairy,Melamine,5/3/2024,Chemical Analysis,2,1,3
+617,Milk,BrandE,Dairy,Artificial sweeteners,6/8/2024,Sensory Evaluation,2,1,0
+618,Butter,BrandE,Dairy,Coloring agents,4/20/2024,Microbiological Analysis,2,0,3
+619,Milk,BrandA,Dairy,Water,3/9/2024,Microbiological Analysis,2,2,0
+620,Wine,BrandD,Beverages,Water,4/10/2024,Spectroscopy,0,1,1
+621,Milk,BrandA,Dairy,Melamine,3/23/2024,Sensory Evaluation,2,0,0
+622,Beef,BrandB,Meat,Chalk,4/15/2024,Sensory Evaluation,2,1,2
+623,Bread,BrandA,Bakery,Chalk,6/10/2024,Chemical Analysis,2,2,2
+624,Honey,BrandE,Bakery,Artificial sweeteners,6/21/2024,Spectroscopy,1,2,0
+625,Cheese,BrandD,Dairy,Melamine,4/9/2024,Microbiological Analysis,1,0,3
+626,Chicken,BrandE,Meat,Melamine,5/8/2024,Sensory Evaluation,2,0,2
+627,Beef,BrandE,Meat,Melamine,1/16/2024,Spectroscopy,1,2,0
+628,Milk,BrandC,Dairy,Water,1/3/2024,Spectroscopy,1,1,2
+629,Bread,BrandC,Bakery,Coloring agents,1/23/2024,Spectroscopy,0,0,1
+630,Honey,BrandC,Bakery,Water,1/16/2024,Spectroscopy,0,2,2
+631,Bread,BrandD,Bakery,Chalk,3/14/2024,Sensory Evaluation,2,2,2
+632,Beef,BrandE,Meat,Melamine,6/28/2024,Sensory Evaluation,0,0,3
+633,Yogurt,BrandB,Dairy,Chalk,5/28/2024,Spectroscopy,2,0,3
+634,Yogurt,BrandD,Dairy,Water,2/22/2024,Chemical Analysis,0,1,2
+635,Bread,BrandE,Bakery,Chalk,4/10/2024,Chemical Analysis,2,1,1
+636,Chicken,BrandE,Meat,Coloring agents,1/31/2024,Sensory Evaluation,1,0,2
+637,Yogurt,BrandB,Dairy,Melamine,4/14/2024,Microbiological Analysis,0,1,2
+638,Yogurt,BrandE,Dairy,Coloring agents,6/29/2024,Spectroscopy,0,0,3
+639,Beef,BrandE,Meat,Artificial sweeteners,4/15/2024,Sensory Evaluation,1,1,2
+640,Honey,BrandB,Bakery,Artificial sweeteners,4/22/2024,Chemical Analysis,2,0,3
+641,Chicken,BrandC,Meat,Artificial sweeteners,1/15/2024,Chemical Analysis,2,1,2
+642,Wine,BrandB,Beverages,Water,5/21/2024,Spectroscopy,1,2,3
+643,Juice,BrandC,Beverages,Chalk,1/26/2024,Chemical Analysis,1,2,0
+644,Milk,BrandE,Dairy,Artificial sweeteners,4/4/2024,Spectroscopy,1,1,0
+645,Honey,BrandA,Bakery,Melamine,3/29/2024,Chemical Analysis,1,0,3
+646,Butter,BrandC,Dairy,Artificial sweeteners,2/10/2024,Chemical Analysis,2,1,2
+647,Cheese,BrandC,Dairy,Water,3/9/2024,Microbiological Analysis,0,1,3
+648,Cheese,BrandC,Dairy,Melamine,2/26/2024,Microbiological Analysis,0,1,2
+649,Beef,BrandB,Meat,Chalk,3/14/2024,Sensory Evaluation,2,2,1
+650,Honey,BrandD,Bakery,Coloring agents,2/16/2024,Chemical Analysis,1,0,2
+651,Cheese,BrandD,Dairy,Coloring agents,6/7/2024,Spectroscopy,2,2,0
+652,Chicken,BrandB,Meat,Chalk,3/16/2024,Spectroscopy,0,0,1
+653,Bread,BrandE,Bakery,Artificial sweeteners,5/18/2024,Sensory Evaluation,1,1,2
+654,Beef,BrandD,Meat,Coloring agents,3/29/2024,Microbiological Analysis,1,0,3
+655,Cheese,BrandB,Dairy,Melamine,1/24/2024,Microbiological Analysis,2,2,3
+656,Bread,BrandC,Bakery,Artificial sweeteners,6/26/2024,Spectroscopy,2,2,0
+657,Honey,BrandE,Bakery,Chalk,1/10/2024,Spectroscopy,1,1,1
+658,Cheese,BrandE,Dairy,Coloring agents,3/9/2024,Microbiological Analysis,1,1,0
+659,Bread,BrandE,Bakery,Coloring agents,1/22/2024,Spectroscopy,0,0,1
+660,Honey,BrandD,Bakery,Melamine,4/1/2024,Chemical Analysis,1,0,2
+661,Wine,BrandA,Beverages,Coloring agents,3/11/2024,Microbiological Analysis,2,1,3
+662,Butter,BrandC,Dairy,Chalk,6/30/2024,Microbiological Analysis,2,2,2
+663,Butter,BrandB,Dairy,Artificial sweeteners,5/13/2024,Microbiological Analysis,1,2,2
+664,Honey,BrandA,Bakery,Water,3/25/2024,Microbiological Analysis,1,2,2
+665,Juice,BrandE,Beverages,Melamine,5/20/2024,Chemical Analysis,1,1,2
+666,Juice,BrandA,Beverages,Artificial sweeteners,1/31/2024,Spectroscopy,2,0,3
+667,Wine,BrandE,Beverages,Water,3/25/2024,Microbiological Analysis,0,1,2
+668,Wine,BrandE,Beverages,Artificial sweeteners,6/13/2024,Microbiological Analysis,2,1,2
+669,Cheese,BrandC,Dairy,Coloring agents,3/19/2024,Microbiological Analysis,0,1,3
+670,Beef,BrandA,Meat,Melamine,6/17/2024,Spectroscopy,1,2,0
+671,Bread,BrandC,Bakery,Water,2/29/2024,Chemical Analysis,0,0,0
+672,Butter,BrandC,Dairy,Water,1/14/2024,Spectroscopy,1,1,3
+673,Cheese,BrandD,Dairy,Coloring agents,5/27/2024,Spectroscopy,0,1,3
+674,Honey,BrandE,Bakery,Artificial sweeteners,6/12/2024,Sensory Evaluation,0,1,1
+675,Cheese,BrandA,Dairy,Coloring agents,6/13/2024,Chemical Analysis,0,0,3
+676,Yogurt,BrandC,Dairy,Chalk,2/16/2024,Chemical Analysis,2,1,0
+677,Yogurt,BrandD,Dairy,Artificial sweeteners,3/9/2024,Microbiological Analysis,2,1,1
+678,Bread,BrandA,Bakery,Water,1/16/2024,Sensory Evaluation,1,2,0
+679,Butter,BrandC,Dairy,Melamine,2/12/2024,Spectroscopy,2,0,1
+680,Bread,BrandD,Bakery,Water,5/11/2024,Chemical Analysis,2,1,3
+681,Bread,BrandC,Bakery,Coloring agents,1/28/2024,Microbiological Analysis,2,2,3
+682,Milk,BrandC,Dairy,Coloring agents,1/30/2024,Chemical Analysis,1,0,3
+683,Juice,BrandD,Beverages,Artificial sweeteners,5/3/2024,Microbiological Analysis,2,1,0
+684,Wine,BrandC,Beverages,Water,4/18/2024,Sensory Evaluation,0,2,3
+685,Juice,BrandB,Beverages,Chalk,1/10/2024,Sensory Evaluation,2,2,1
+686,Chicken,BrandB,Meat,Water,5/26/2024,Chemical Analysis,2,1,0
+687,Beef,BrandC,Meat,Chalk,2/8/2024,Sensory Evaluation,0,1,3
+688,Juice,BrandC,Beverages,Melamine,2/25/2024,Spectroscopy,2,0,2
+689,Beef,BrandE,Meat,Melamine,3/1/2024,Chemical Analysis,2,2,1
+690,Cheese,BrandB,Dairy,Coloring agents,4/16/2024,Chemical Analysis,2,1,3
+691,Honey,BrandC,Bakery,Melamine,1/15/2024,Microbiological Analysis,1,2,3
+692,Wine,BrandD,Beverages,Artificial sweeteners,3/1/2024,Microbiological Analysis,1,2,0
+693,Wine,BrandA,Beverages,Chalk,5/4/2024,Microbiological Analysis,2,2,2
+694,Bread,BrandB,Bakery,Coloring agents,6/25/2024,Sensory Evaluation,1,1,0
+695,Wine,BrandD,Beverages,Melamine,2/27/2024,Sensory Evaluation,1,0,1
+696,Yogurt,BrandD,Dairy,Water,4/9/2024,Microbiological Analysis,2,2,3
+697,Juice,BrandD,Beverages,Artificial sweeteners,3/7/2024,Spectroscopy,2,0,1
+698,Yogurt,BrandD,Dairy,Chalk,5/8/2024,Spectroscopy,1,1,0
+699,Beef,BrandC,Meat,Water,5/13/2024,Sensory Evaluation,2,2,0
+700,Chicken,BrandA,Meat,Coloring agents,5/10/2024,Microbiological Analysis,0,1,0
+701,Yogurt,BrandB,Dairy,Chalk,4/26/2024,Sensory Evaluation,1,2,1
+702,Chicken,BrandC,Meat,Chalk,5/23/2024,Microbiological Analysis,0,0,3
+703,Honey,BrandA,Bakery,Artificial sweeteners,1/9/2024,Sensory Evaluation,1,1,2
+704,Beef,BrandB,Meat,Water,4/8/2024,Sensory Evaluation,0,1,0
+705,Butter,BrandA,Dairy,Water,1/21/2024,Chemical Analysis,0,0,2
+706,Chicken,BrandE,Meat,Artificial sweeteners,2/5/2024,Chemical Analysis,0,0,2
+707,Cheese,BrandD,Dairy,Artificial sweeteners,6/2/2024,Microbiological Analysis,0,0,0
+708,Honey,BrandD,Bakery,Chalk,1/3/2024,Microbiological Analysis,0,1,1
+709,Juice,BrandC,Beverages,Chalk,1/31/2024,Spectroscopy,0,2,2
+710,Yogurt,BrandE,Dairy,Coloring agents,2/24/2024,Microbiological Analysis,1,2,2
+711,Cheese,BrandE,Dairy,Water,4/26/2024,Chemical Analysis,2,0,2
+712,Yogurt,BrandB,Dairy,Chalk,4/5/2024,Spectroscopy,2,1,2
+713,Milk,BrandC,Dairy,Chalk,5/31/2024,Spectroscopy,0,1,1
+714,Milk,BrandE,Dairy,Water,2/8/2024,Sensory Evaluation,0,1,0
+715,Beef,BrandC,Meat,Artificial sweeteners,5/24/2024,Microbiological Analysis,2,2,0
+716,Cheese,BrandB,Dairy,Coloring agents,6/19/2024,Microbiological Analysis,2,2,3
+717,Bread,BrandB,Bakery,Coloring agents,6/5/2024,Chemical Analysis,2,1,0
+718,Juice,BrandE,Beverages,Artificial sweeteners,3/27/2024,Chemical Analysis,1,0,1
+719,Bread,BrandA,Bakery,Melamine,4/24/2024,Sensory Evaluation,0,1,2
+720,Chicken,BrandB,Meat,Coloring agents,1/11/2024,Microbiological Analysis,1,1,1
+721,Juice,BrandB,Beverages,Melamine,2/1/2024,Spectroscopy,1,1,3
+722,Milk,BrandE,Dairy,Water,5/6/2024,Chemical Analysis,2,0,0
+723,Butter,BrandC,Dairy,Water,2/9/2024,Spectroscopy,1,0,3
+724,Bread,BrandA,Bakery,Chalk,4/1/2024,Sensory Evaluation,2,0,3
+725,Beef,BrandB,Meat,Water,5/28/2024,Sensory Evaluation,1,2,1
+726,Chicken,BrandC,Meat,Coloring agents,4/7/2024,Spectroscopy,1,1,1
+727,Yogurt,BrandE,Dairy,Coloring agents,4/9/2024,Sensory Evaluation,1,0,3
+728,Bread,BrandE,Bakery,Artificial sweeteners,2/28/2024,Sensory Evaluation,0,2,3
+729,Milk,BrandB,Dairy,Water,3/22/2024,Spectroscopy,2,1,0
+730,Chicken,BrandC,Meat,Coloring agents,1/9/2024,Sensory Evaluation,0,2,0
+731,Beef,BrandC,Meat,Water,5/17/2024,Sensory Evaluation,2,2,1
+732,Juice,BrandA,Beverages,Chalk,6/4/2024,Microbiological Analysis,1,2,1
+733,Honey,BrandE,Bakery,Chalk,3/1/2024,Chemical Analysis,2,0,1
+734,Chicken,BrandA,Meat,Artificial sweeteners,4/1/2024,Microbiological Analysis,0,2,0
+735,Yogurt,BrandC,Dairy,Chalk,2/23/2024,Microbiological Analysis,2,1,1
+736,Chicken,BrandA,Meat,Artificial sweeteners,5/25/2024,Sensory Evaluation,1,0,1
+737,Cheese,BrandB,Dairy,Artificial sweeteners,5/6/2024,Chemical Analysis,1,0,1
+738,Yogurt,BrandE,Dairy,Coloring agents,3/28/2024,Chemical Analysis,2,1,0
+739,Juice,BrandC,Beverages,Coloring agents,1/23/2024,Chemical Analysis,2,0,1
+740,Wine,BrandE,Beverages,Water,4/9/2024,Microbiological Analysis,1,0,2
+741,Butter,BrandD,Dairy,Melamine,2/7/2024,Chemical Analysis,0,1,3
+742,Milk,BrandA,Dairy,Artificial sweeteners,5/7/2024,Microbiological Analysis,2,1,3
+743,Juice,BrandA,Beverages,Water,6/27/2024,Chemical Analysis,0,2,0
+744,Butter,BrandA,Dairy,Artificial sweeteners,2/24/2024,Spectroscopy,0,1,0
+745,Juice,BrandD,Beverages,Artificial sweeteners,1/9/2024,Microbiological Analysis,0,1,1
+746,Butter,BrandC,Dairy,Chalk,6/30/2024,Sensory Evaluation,1,1,2
+747,Cheese,BrandE,Dairy,Artificial sweeteners,5/20/2024,Sensory Evaluation,1,1,1
+748,Chicken,BrandB,Meat,Coloring agents,2/2/2024,Sensory Evaluation,0,2,3
+749,Bread,BrandB,Bakery,Melamine,6/4/2024,Sensory Evaluation,0,1,3
+750,Juice,BrandC,Beverages,Chalk,6/3/2024,Microbiological Analysis,1,0,1
+751,Cheese,BrandA,Dairy,Coloring agents,1/13/2024,Chemical Analysis,1,2,2
+752,Wine,BrandD,Beverages,Artificial sweeteners,5/12/2024,Sensory Evaluation,0,1,1
+753,Honey,BrandB,Bakery,Melamine,5/26/2024,Chemical Analysis,1,1,0
+754,Beef,BrandD,Meat,Coloring agents,3/22/2024,Spectroscopy,0,2,1
+755,Chicken,BrandE,Meat,Water,1/12/2024,Spectroscopy,2,0,2
+756,Wine,BrandB,Beverages,Coloring agents,5/22/2024,Spectroscopy,1,0,0
+757,Honey,BrandA,Bakery,Artificial sweeteners,3/26/2024,Microbiological Analysis,1,2,2
+758,Cheese,BrandA,Dairy,Water,3/18/2024,Chemical Analysis,2,2,1
+759,Bread,BrandE,Bakery,Artificial sweeteners,3/5/2024,Spectroscopy,2,0,0
+760,Butter,BrandC,Dairy,Water,4/16/2024,Sensory Evaluation,2,2,0
+761,Butter,BrandC,Dairy,Water,3/19/2024,Spectroscopy,2,2,1
+762,Beef,BrandB,Meat,Artificial sweeteners,2/10/2024,Chemical Analysis,1,1,0
+763,Chicken,BrandA,Meat,Melamine,4/15/2024,Sensory Evaluation,0,1,2
+764,Bread,BrandC,Bakery,Coloring agents,6/26/2024,Sensory Evaluation,1,1,0
+765,Honey,BrandC,Bakery,Coloring agents,5/16/2024,Sensory Evaluation,0,2,2
+766,Juice,BrandC,Beverages,Artificial sweeteners,4/23/2024,Spectroscopy,0,2,2
+767,Beef,BrandD,Meat,Coloring agents,6/19/2024,Microbiological Analysis,1,1,0
+768,Juice,BrandE,Beverages,Chalk,4/19/2024,Spectroscopy,2,0,2
+769,Milk,BrandC,Dairy,Water,2/18/2024,Microbiological Analysis,0,2,2
+770,Yogurt,BrandE,Dairy,Coloring agents,5/24/2024,Microbiological Analysis,0,1,0
+771,Honey,BrandA,Bakery,Artificial sweeteners,3/28/2024,Sensory Evaluation,0,1,2
+772,Chicken,BrandE,Meat,Water,5/8/2024,Chemical Analysis,1,0,1
+773,Wine,BrandD,Beverages,Melamine,1/15/2024,Chemical Analysis,1,0,2
+774,Bread,BrandD,Bakery,Melamine,4/23/2024,Sensory Evaluation,0,2,3
+775,Milk,BrandB,Dairy,Melamine,2/19/2024,Spectroscopy,2,0,3
+776,Wine,BrandB,Beverages,Coloring agents,2/20/2024,Sensory Evaluation,0,2,3
+777,Cheese,BrandD,Dairy,Melamine,2/15/2024,Spectroscopy,2,0,1
+778,Butter,BrandB,Dairy,Artificial sweeteners,6/23/2024,Chemical Analysis,0,1,0
+779,Butter,BrandA,Dairy,Coloring agents,1/9/2024,Chemical Analysis,0,1,1
+780,Juice,BrandC,Beverages,Melamine,2/28/2024,Spectroscopy,0,0,1
+781,Cheese,BrandD,Dairy,Coloring agents,6/12/2024,Microbiological Analysis,0,0,0
+782,Honey,BrandE,Bakery,Water,3/30/2024,Sensory Evaluation,2,0,0
+783,Yogurt,BrandA,Dairy,Chalk,5/6/2024,Chemical Analysis,1,0,0
+784,Yogurt,BrandC,Dairy,Chalk,6/18/2024,Spectroscopy,2,1,0
+785,Chicken,BrandB,Meat,Coloring agents,4/21/2024,Chemical Analysis,0,1,1
+786,Juice,BrandD,Beverages,Chalk,2/17/2024,Sensory Evaluation,0,0,1
+787,Cheese,BrandD,Dairy,Water,4/30/2024,Sensory Evaluation,2,2,0
+788,Butter,BrandE,Dairy,Artificial sweeteners,1/23/2024,Sensory Evaluation,2,1,1
+789,Chicken,BrandE,Meat,Melamine,6/25/2024,Microbiological Analysis,2,2,2
+790,Butter,BrandA,Dairy,Coloring agents,4/1/2024,Sensory Evaluation,0,2,1
+791,Yogurt,BrandA,Dairy,Artificial sweeteners,6/4/2024,Spectroscopy,1,2,3
+792,Juice,BrandA,Beverages,Coloring agents,5/17/2024,Chemical Analysis,0,0,3
+793,Cheese,BrandA,Dairy,Water,6/13/2024,Sensory Evaluation,0,0,2
+794,Bread,BrandA,Bakery,Melamine,5/22/2024,Chemical Analysis,0,0,1
+795,Milk,BrandE,Dairy,Chalk,3/6/2024,Chemical Analysis,0,0,0
+796,Milk,BrandC,Dairy,Melamine,4/15/2024,Chemical Analysis,1,2,2
+797,Bread,BrandB,Bakery,Artificial sweeteners,4/5/2024,Chemical Analysis,2,0,3
+798,Yogurt,BrandD,Dairy,Melamine,4/17/2024,Chemical Analysis,2,2,0
+799,Chicken,BrandC,Meat,Artificial sweeteners,3/24/2024,Sensory Evaluation,1,1,1
+800,Wine,BrandD,Beverages,Melamine,1/12/2024,Spectroscopy,2,2,1
+801,Honey,BrandA,Bakery,Water,1/11/2024,Chemical Analysis,1,2,2
+802,Cheese,BrandA,Dairy,Chalk,5/10/2024,Spectroscopy,1,2,2
+803,Butter,BrandA,Dairy,Chalk,2/28/2024,Microbiological Analysis,1,0,3
+804,Wine,BrandA,Beverages,Water,1/12/2024,Microbiological Analysis,0,2,2
+805,Honey,BrandA,Bakery,Water,3/28/2024,Sensory Evaluation,1,1,3
+806,Milk,BrandD,Dairy,Water,6/14/2024,Chemical Analysis,1,2,1
+807,Chicken,BrandB,Meat,Coloring agents,5/1/2024,Sensory Evaluation,2,2,0
+808,Chicken,BrandA,Meat,Melamine,6/12/2024,Sensory Evaluation,0,2,3
+809,Yogurt,BrandB,Dairy,Chalk,3/10/2024,Spectroscopy,2,0,1
+810,Chicken,BrandB,Meat,Chalk,4/5/2024,Microbiological Analysis,2,1,0
+811,Honey,BrandE,Bakery,Melamine,5/20/2024,Spectroscopy,2,0,3
+812,Juice,BrandD,Beverages,Coloring agents,2/20/2024,Sensory Evaluation,1,1,3
+813,Juice,BrandE,Beverages,Artificial sweeteners,4/15/2024,Sensory Evaluation,0,1,3
+814,Milk,BrandC,Dairy,Coloring agents,1/21/2024,Chemical Analysis,2,1,3
+815,Wine,BrandA,Beverages,Artificial sweeteners,3/7/2024,Microbiological Analysis,1,2,3
+816,Chicken,BrandA,Meat,Chalk,4/21/2024,Chemical Analysis,0,0,2
+817,Bread,BrandB,Bakery,Melamine,3/16/2024,Microbiological Analysis,0,1,3
+818,Chicken,BrandE,Meat,Coloring agents,2/13/2024,Chemical Analysis,2,0,1
+819,Chicken,BrandD,Meat,Water,5/10/2024,Microbiological Analysis,1,2,1
+820,Beef,BrandA,Meat,Artificial sweeteners,2/18/2024,Chemical Analysis,2,2,2
+821,Wine,BrandD,Beverages,Coloring agents,6/4/2024,Microbiological Analysis,2,1,2
+822,Yogurt,BrandC,Dairy,Coloring agents,1/29/2024,Microbiological Analysis,0,2,2
+823,Bread,BrandB,Bakery,Coloring agents,6/3/2024,Sensory Evaluation,1,2,2
+824,Wine,BrandC,Beverages,Coloring agents,5/7/2024,Sensory Evaluation,0,0,0
+825,Honey,BrandD,Bakery,Melamine,4/9/2024,Microbiological Analysis,0,2,0
+826,Wine,BrandE,Beverages,Coloring agents,1/4/2024,Sensory Evaluation,0,2,2
+827,Juice,BrandA,Beverages,Chalk,1/31/2024,Chemical Analysis,0,0,2
+828,Beef,BrandC,Meat,Artificial sweeteners,3/10/2024,Microbiological Analysis,2,0,0
+829,Butter,BrandA,Dairy,Coloring agents,5/4/2024,Sensory Evaluation,2,0,3
+830,Juice,BrandA,Beverages,Melamine,6/18/2024,Microbiological Analysis,0,2,2
+831,Yogurt,BrandD,Dairy,Coloring agents,2/5/2024,Spectroscopy,2,2,1
+832,Chicken,BrandD,Meat,Chalk,6/3/2024,Sensory Evaluation,0,0,2
+833,Cheese,BrandD,Dairy,Chalk,1/12/2024,Microbiological Analysis,1,2,1
+834,Juice,BrandC,Beverages,Melamine,1/5/2024,Spectroscopy,1,0,0
+835,Chicken,BrandB,Meat,Water,6/18/2024,Sensory Evaluation,2,1,2
+836,Bread,BrandC,Bakery,Chalk,5/27/2024,Sensory Evaluation,2,0,1
+837,Beef,BrandE,Meat,Artificial sweeteners,2/28/2024,Spectroscopy,2,0,1
+838,Yogurt,BrandC,Dairy,Artificial sweeteners,5/12/2024,Spectroscopy,2,2,0
+839,Bread,BrandA,Bakery,Artificial sweeteners,4/2/2024,Sensory Evaluation,2,0,2
+840,Chicken,BrandE,Meat,Melamine,4/14/2024,Chemical Analysis,0,0,3
+841,Yogurt,BrandA,Dairy,Coloring agents,6/15/2024,Chemical Analysis,2,0,0
+842,Bread,BrandA,Bakery,Coloring agents,6/1/2024,Microbiological Analysis,0,1,2
+843,Chicken,BrandA,Meat,Chalk,1/7/2024,Spectroscopy,2,2,0
+844,Wine,BrandE,Beverages,Water,1/17/2024,Spectroscopy,0,1,2
+845,Milk,BrandD,Dairy,Chalk,3/21/2024,Microbiological Analysis,2,0,0
+846,Yogurt,BrandD,Dairy,Artificial sweeteners,4/16/2024,Chemical Analysis,1,0,2
+847,Beef,BrandA,Meat,Coloring agents,2/12/2024,Spectroscopy,2,0,0
+848,Bread,BrandA,Bakery,Water,6/3/2024,Chemical Analysis,0,2,0
+849,Beef,BrandC,Meat,Artificial sweeteners,5/19/2024,Sensory Evaluation,2,0,3
+850,Cheese,BrandB,Dairy,Coloring agents,1/8/2024,Spectroscopy,1,2,2
+851,Butter,BrandB,Dairy,Artificial sweeteners,2/28/2024,Chemical Analysis,2,2,0
+852,Bread,BrandA,Bakery,Artificial sweeteners,1/6/2024,Chemical Analysis,0,1,3
+853,Wine,BrandB,Beverages,Chalk,2/5/2024,Sensory Evaluation,2,1,1
+854,Butter,BrandD,Dairy,Chalk,5/8/2024,Chemical Analysis,0,1,2
+855,Juice,BrandD,Beverages,Artificial sweeteners,5/4/2024,Spectroscopy,1,0,0
+856,Beef,BrandE,Meat,Artificial sweeteners,1/4/2024,Spectroscopy,1,1,1
+857,Wine,BrandE,Beverages,Melamine,1/10/2024,Spectroscopy,2,2,3
+858,Beef,BrandD,Meat,Melamine,1/14/2024,Microbiological Analysis,0,1,2
+859,Bread,BrandC,Bakery,Artificial sweeteners,3/19/2024,Microbiological Analysis,2,0,1
+860,Beef,BrandD,Meat,Coloring agents,4/7/2024,Spectroscopy,0,1,0
+861,Honey,BrandA,Bakery,Chalk,6/23/2024,Microbiological Analysis,1,0,2
+862,Bread,BrandA,Bakery,Chalk,3/18/2024,Microbiological Analysis,2,2,2
+863,Butter,BrandD,Dairy,Water,1/19/2024,Sensory Evaluation,0,1,0
+864,Wine,BrandB,Beverages,Artificial sweeteners,5/22/2024,Spectroscopy,0,0,1
+865,Honey,BrandD,Bakery,Water,5/18/2024,Chemical Analysis,0,1,0
+866,Butter,BrandD,Dairy,Water,6/26/2024,Microbiological Analysis,1,1,2
+867,Milk,BrandE,Dairy,Chalk,4/6/2024,Chemical Analysis,2,1,0
+868,Chicken,BrandE,Meat,Chalk,3/27/2024,Chemical Analysis,2,1,2
+869,Milk,BrandE,Dairy,Chalk,5/2/2024,Spectroscopy,1,1,1
+870,Wine,BrandB,Beverages,Artificial sweeteners,3/13/2024,Microbiological Analysis,0,0,3
+871,Beef,BrandE,Meat,Water,5/24/2024,Sensory Evaluation,1,1,1
+872,Chicken,BrandC,Meat,Chalk,6/27/2024,Spectroscopy,2,2,2
+873,Milk,BrandC,Dairy,Water,6/25/2024,Sensory Evaluation,0,0,1
+874,Chicken,BrandA,Meat,Coloring agents,2/17/2024,Chemical Analysis,2,0,1
+875,Butter,BrandD,Dairy,Water,4/16/2024,Sensory Evaluation,2,0,3
+876,Yogurt,BrandC,Dairy,Coloring agents,1/11/2024,Spectroscopy,2,2,2
+877,Wine,BrandC,Beverages,Chalk,6/2/2024,Microbiological Analysis,0,2,1
+878,Juice,BrandC,Beverages,Chalk,5/22/2024,Sensory Evaluation,0,1,0
+879,Yogurt,BrandB,Dairy,Coloring agents,1/15/2024,Spectroscopy,2,2,1
+880,Milk,BrandA,Dairy,Water,5/21/2024,Chemical Analysis,1,1,0
+881,Butter,BrandA,Dairy,Water,3/29/2024,Microbiological Analysis,0,0,2
+882,Wine,BrandC,Beverages,Melamine,5/24/2024,Microbiological Analysis,0,0,1
+883,Butter,BrandA,Dairy,Chalk,6/28/2024,Spectroscopy,0,2,2
+884,Milk,BrandD,Dairy,Water,3/26/2024,Spectroscopy,1,2,2
+885,Juice,BrandA,Beverages,Water,1/5/2024,Sensory Evaluation,0,0,0
+886,Milk,BrandB,Dairy,Water,2/15/2024,Chemical Analysis,1,1,3
+887,Wine,BrandD,Beverages,Coloring agents,2/12/2024,Microbiological Analysis,1,2,1
+888,Honey,BrandC,Bakery,Water,2/16/2024,Sensory Evaluation,1,0,1
+889,Chicken,BrandB,Meat,Artificial sweeteners,1/6/2024,Microbiological Analysis,1,2,1
+890,Chicken,BrandC,Meat,Coloring agents,4/23/2024,Spectroscopy,1,0,2
+891,Butter,BrandB,Dairy,Coloring agents,6/15/2024,Microbiological Analysis,1,1,2
+892,Wine,BrandB,Beverages,Water,1/23/2024,Sensory Evaluation,1,1,0
+893,Wine,BrandA,Beverages,Coloring agents,1/29/2024,Chemical Analysis,0,1,3
+894,Milk,BrandE,Dairy,Coloring agents,5/26/2024,Spectroscopy,0,1,1
+895,Chicken,BrandD,Meat,Artificial sweeteners,3/6/2024,Sensory Evaluation,0,2,1
+896,Bread,BrandA,Bakery,Water,6/19/2024,Microbiological Analysis,1,1,2
+897,Juice,BrandE,Beverages,Melamine,4/24/2024,Microbiological Analysis,1,1,1
+898,Wine,BrandC,Beverages,Coloring agents,1/4/2024,Microbiological Analysis,2,0,3
+899,Chicken,BrandB,Meat,Chalk,2/29/2024,Sensory Evaluation,0,2,2
+900,Wine,BrandC,Beverages,Melamine,4/21/2024,Spectroscopy,1,0,1
+901,Bread,BrandA,Bakery,Water,3/20/2024,Chemical Analysis,0,0,2
+902,Wine,BrandD,Beverages,Chalk,2/6/2024,Microbiological Analysis,1,2,2
+903,Juice,BrandD,Beverages,Water,1/16/2024,Microbiological Analysis,2,2,3
+904,Juice,BrandD,Beverages,Coloring agents,3/17/2024,Spectroscopy,1,2,0
+905,Chicken,BrandA,Meat,Melamine,3/19/2024,Sensory Evaluation,0,0,3
+906,Milk,BrandA,Dairy,Chalk,4/13/2024,Microbiological Analysis,1,1,1
+907,Milk,BrandA,Dairy,Melamine,2/8/2024,Microbiological Analysis,2,2,0
+908,Wine,BrandE,Beverages,Artificial sweeteners,4/8/2024,Chemical Analysis,2,1,0
+909,Milk,BrandA,Dairy,Water,5/2/2024,Sensory Evaluation,1,1,2
+910,Beef,BrandD,Meat,Water,6/3/2024,Microbiological Analysis,2,0,2
+911,Bread,BrandE,Bakery,Coloring agents,3/26/2024,Spectroscopy,1,1,1
+912,Cheese,BrandC,Dairy,Melamine,6/2/2024,Sensory Evaluation,1,0,0
+913,Milk,BrandE,Dairy,Artificial sweeteners,2/5/2024,Sensory Evaluation,0,1,1
+914,Cheese,BrandD,Dairy,Melamine,5/19/2024,Microbiological Analysis,0,2,2
+915,Honey,BrandD,Bakery,Artificial sweeteners,2/15/2024,Chemical Analysis,2,1,2
+916,Beef,BrandB,Meat,Artificial sweeteners,6/4/2024,Microbiological Analysis,2,2,1
+917,Honey,BrandA,Bakery,Artificial sweeteners,1/30/2024,Spectroscopy,2,0,3
+918,Chicken,BrandE,Meat,Melamine,2/4/2024,Spectroscopy,0,2,3
+919,Yogurt,BrandB,Dairy,Water,4/20/2024,Chemical Analysis,0,0,3
+920,Honey,BrandA,Bakery,Melamine,4/27/2024,Spectroscopy,1,2,2
+921,Beef,BrandB,Meat,Chalk,6/15/2024,Chemical Analysis,1,2,3
+922,Chicken,BrandB,Meat,Chalk,3/25/2024,Chemical Analysis,1,0,2
+923,Beef,BrandE,Meat,Chalk,3/26/2024,Spectroscopy,1,0,1
+924,Honey,BrandC,Bakery,Artificial sweeteners,1/17/2024,Sensory Evaluation,2,2,2
+925,Chicken,BrandD,Meat,Water,3/1/2024,Chemical Analysis,0,1,3
+926,Cheese,BrandC,Dairy,Chalk,1/8/2024,Sensory Evaluation,0,0,2
+927,Honey,BrandE,Bakery,Chalk,6/13/2024,Chemical Analysis,2,2,1
+928,Beef,BrandC,Meat,Water,3/4/2024,Sensory Evaluation,1,1,1
+929,Yogurt,BrandE,Dairy,Water,5/9/2024,Microbiological Analysis,0,0,2
+930,Yogurt,BrandC,Dairy,Water,3/26/2024,Microbiological Analysis,1,1,1
+931,Milk,BrandE,Dairy,Coloring agents,3/26/2024,Spectroscopy,1,2,3
+932,Chicken,BrandD,Meat,Water,4/29/2024,Sensory Evaluation,1,0,0
+933,Yogurt,BrandD,Dairy,Water,5/26/2024,Chemical Analysis,1,1,2
+934,Chicken,BrandA,Meat,Coloring agents,1/24/2024,Chemical Analysis,1,1,2
+935,Yogurt,BrandA,Dairy,Chalk,6/12/2024,Chemical Analysis,1,2,0
+936,Yogurt,BrandD,Dairy,Artificial sweeteners,4/16/2024,Chemical Analysis,0,2,0
+937,Juice,BrandA,Beverages,Chalk,3/29/2024,Sensory Evaluation,0,1,1
+938,Wine,BrandC,Beverages,Coloring agents,5/5/2024,Sensory Evaluation,2,1,1
+939,Juice,BrandC,Beverages,Water,5/8/2024,Microbiological Analysis,2,0,2
+940,Chicken,BrandC,Meat,Water,2/14/2024,Microbiological Analysis,0,2,3
+941,Milk,BrandD,Dairy,Coloring agents,1/7/2024,Microbiological Analysis,1,0,1
+942,Cheese,BrandB,Dairy,Melamine,1/11/2024,Chemical Analysis,1,1,3
+943,Chicken,BrandD,Meat,Coloring agents,6/6/2024,Chemical Analysis,1,1,2
+944,Honey,BrandE,Bakery,Water,6/17/2024,Microbiological Analysis,0,0,2
+945,Beef,BrandA,Meat,Melamine,1/10/2024,Microbiological Analysis,0,2,0
+946,Bread,BrandD,Bakery,Water,5/8/2024,Chemical Analysis,0,1,0
+947,Milk,BrandB,Dairy,Chalk,3/1/2024,Chemical Analysis,1,0,0
+948,Cheese,BrandE,Dairy,Artificial sweeteners,5/1/2024,Microbiological Analysis,2,0,2
+949,Cheese,BrandE,Dairy,Coloring agents,5/31/2024,Spectroscopy,0,0,3
+950,Bread,BrandC,Bakery,Artificial sweeteners,5/27/2024,Microbiological Analysis,0,1,3
+951,Wine,BrandC,Beverages,Melamine,5/2/2024,Chemical Analysis,1,2,3
+952,Honey,BrandC,Bakery,Artificial sweeteners,2/27/2024,Spectroscopy,0,2,1
+953,Milk,BrandE,Dairy,Artificial sweeteners,1/8/2024,Sensory Evaluation,0,1,3
+954,Cheese,BrandD,Dairy,Water,6/23/2024,Sensory Evaluation,2,0,2
+955,Cheese,BrandA,Dairy,Chalk,5/18/2024,Spectroscopy,1,2,2
+956,Chicken,BrandD,Meat,Water,4/20/2024,Sensory Evaluation,1,2,3
+957,Butter,BrandC,Dairy,Water,2/28/2024,Spectroscopy,1,0,2
+958,Beef,BrandE,Meat,Artificial sweeteners,2/12/2024,Sensory Evaluation,2,0,3
+959,Honey,BrandE,Bakery,Chalk,5/7/2024,Chemical Analysis,0,2,0
+960,Beef,BrandB,Meat,Melamine,1/2/2024,Spectroscopy,2,1,0
+961,Juice,BrandA,Beverages,Artificial sweeteners,5/21/2024,Chemical Analysis,2,2,0
+962,Beef,BrandA,Meat,Water,2/2/2024,Microbiological Analysis,1,0,3
+963,Bread,BrandA,Bakery,Water,4/19/2024,Spectroscopy,0,2,2
+964,Wine,BrandE,Beverages,Chalk,4/25/2024,Microbiological Analysis,2,0,3
+965,Chicken,BrandD,Meat,Chalk,3/8/2024,Chemical Analysis,1,2,0
+966,Yogurt,BrandB,Dairy,Chalk,5/31/2024,Spectroscopy,2,1,2
+967,Milk,BrandB,Dairy,Artificial sweeteners,5/14/2024,Sensory Evaluation,0,0,3
+968,Chicken,BrandB,Meat,Melamine,5/31/2024,Chemical Analysis,0,0,0
+969,Bread,BrandD,Bakery,Coloring agents,2/12/2024,Microbiological Analysis,2,0,0
+970,Milk,BrandB,Dairy,Chalk,3/10/2024,Chemical Analysis,0,0,2
+971,Juice,BrandA,Beverages,Coloring agents,1/2/2024,Microbiological Analysis,1,1,0
+972,Wine,BrandC,Beverages,Artificial sweeteners,4/26/2024,Chemical Analysis,1,2,1
+973,Beef,BrandD,Meat,Melamine,1/27/2024,Microbiological Analysis,2,2,2
+974,Chicken,BrandD,Meat,Coloring agents,4/7/2024,Sensory Evaluation,1,2,1
+975,Cheese,BrandE,Dairy,Chalk,1/29/2024,Microbiological Analysis,1,0,1
+976,Honey,BrandC,Bakery,Artificial sweeteners,1/17/2024,Microbiological Analysis,0,2,0
+977,Cheese,BrandE,Dairy,Artificial sweeteners,4/18/2024,Microbiological Analysis,1,1,3
+978,Butter,BrandB,Dairy,Chalk,3/5/2024,Sensory Evaluation,1,2,3
+979,Butter,BrandE,Dairy,Water,3/5/2024,Chemical Analysis,1,1,2
+980,Wine,BrandA,Beverages,Melamine,2/23/2024,Microbiological Analysis,1,1,1
+981,Bread,BrandB,Bakery,Coloring agents,2/7/2024,Sensory Evaluation,0,1,2
+982,Milk,BrandA,Dairy,Chalk,4/25/2024,Sensory Evaluation,0,2,2
+983,Milk,BrandB,Dairy,Artificial sweeteners,5/21/2024,Microbiological Analysis,1,1,2
+984,Cheese,BrandA,Dairy,Coloring agents,4/29/2024,Microbiological Analysis,0,1,1
+985,Bread,BrandE,Bakery,Artificial sweeteners,6/19/2024,Microbiological Analysis,2,2,2
+986,Chicken,BrandA,Meat,Melamine,1/22/2024,Chemical Analysis,2,1,1
+987,Bread,BrandE,Bakery,Coloring agents,5/11/2024,Microbiological Analysis,2,0,2
+988,Juice,BrandC,Beverages,Coloring agents,3/26/2024,Sensory Evaluation,0,1,2
+989,Yogurt,BrandB,Dairy,Melamine,3/19/2024,Chemical Analysis,1,0,3
+990,Juice,BrandD,Beverages,Artificial sweeteners,1/18/2024,Spectroscopy,1,0,0
+991,Yogurt,BrandB,Dairy,Water,2/14/2024,Chemical Analysis,0,0,3
+992,Honey,BrandE,Bakery,Coloring agents,5/28/2024,Sensory Evaluation,1,0,2
+993,Chicken,BrandE,Meat,Chalk,3/20/2024,Chemical Analysis,2,1,2
+994,Milk,BrandB,Dairy,Artificial sweeteners,3/23/2024,Microbiological Analysis,2,1,2
+995,Juice,BrandB,Beverages,Coloring agents,1/12/2024,Microbiological Analysis,2,2,3
+996,Butter,BrandD,Dairy,Artificial sweeteners,6/13/2024,Chemical Analysis,0,2,0
+997,Beef,BrandD,Meat,Melamine,5/26/2024,Microbiological Analysis,0,2,3
+998,Bread,BrandD,Bakery,Chalk,3/25/2024,Microbiological Analysis,1,0,0
+999,Juice,BrandE,Beverages,Chalk,3/2/2024,Spectroscopy,0,0,2
+1000,Chicken,BrandC,Meat,Artificial sweeteners,5/27/2024,Spectroscopy,0,1,3
