@@ -10,7 +10,9 @@ severity_model = joblib.load('severity_model.pkl')
 action_model = joblib.load('action_taken_model.pkl')
 
 # Initialize label encoders
-data = pd.read_csv('cleaned_food_adulteration_data.csv')
+data = data = pd.read_csv('data/cleaned_food_adulteration_data.csv')
+
+
 product_encoder = LabelEncoder()
 adulterant_encoder = LabelEncoder()
 product_encoder.fit(data['product_name'])
@@ -21,7 +23,9 @@ st.title("Food Adulteration Dashboard")
 
 # Dashboard Section
 st.header("Data Overview")
-data_sample = pd.read_csv('cleaned_food_adulteration_data.csv')
+data_sample =data = pd.read_csv('data/cleaned_food_adulteration_data.csv')
+
+
 st.write("Sample Data:", data_sample.head())
 
 # Charts
@@ -107,4 +111,6 @@ if st.button("Predict All"):
     st.write(f"Predicted Adulterant: {pred_adulterant_str}")
     st.write(f"Predicted Severity: {severity_map[pred_severity[0]]}")
     st.write(f"Predicted Action: {action_map[pred_action[0]]}")
+
+
 
